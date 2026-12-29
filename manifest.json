@@ -1,0 +1,1334 @@
+{
+  "generated": "2026-12-29",
+  "version": "github-pages-v1",
+  "site_url": "https://yangyongyu0506.github.io/THU-course-review/",
+  "original_video_release": "https://github.com/Yangyongyu0506/THU-course-review/releases/tag/originals-1080p",
+  "video_policy": {
+    "resolution": "1920x1080",
+    "video": "H.264",
+    "audio": "AAC 128 kbps mono",
+    "notes": "网页版为控制 GitHub Pages 体积做了码率优化；未降码率原视频在 GitHub Releases。"
+  },
+  "courses": [
+    {
+      "name": "自动控制理论(1)",
+      "folder": "自动控制理论1",
+      "outline_pages": 35,
+      "outline_stems": 38,
+      "episodes": [
+        {
+          "number": "01",
+          "title": "模型 I：从微分方程到传递函数与框图",
+          "file": "自动控制理论1/自动控制理论1_第01讲_模型I_微分方程到传递函数与框图.mp4",
+          "duration": "7:47",
+          "stems": "自动控制理论1/第01讲_题目卡.png"
+        },
+        {
+          "number": "02",
+          "title": "模型 II：状态空间与标准形",
+          "file": "自动控制理论1/自动控制理论1_第02讲_模型II_状态空间与标准形.mp4",
+          "duration": "7:55",
+          "stems": "自动控制理论1/第02讲_题目卡.png"
+        },
+        {
+          "number": "03",
+          "title": "状态响应与结构性质",
+          "file": "自动控制理论1/自动控制理论1_第03讲_状态响应与结构性质.mp4",
+          "duration": "7:25",
+          "stems": "自动控制理论1/第03讲_题目卡.png"
+        },
+        {
+          "number": "04",
+          "title": "稳定性 I：李雅普诺夫与 Routh",
+          "file": "自动控制理论1/自动控制理论1_第04讲_李雅普诺夫与Routh稳定性.mp4",
+          "duration": "7:35",
+          "stems": "自动控制理论1/第04讲_题目卡.png"
+        },
+        {
+          "number": "05",
+          "title": "稳定性 II：根轨迹与频率特性",
+          "file": "自动控制理论1/自动控制理论1_第05讲_根轨迹与频域稳定性.mp4",
+          "duration": "7:41",
+          "stems": "自动控制理论1/第05讲_题目卡.png"
+        },
+        {
+          "number": "06",
+          "title": "稳态误差与动态性能",
+          "file": "自动控制理论1/自动控制理论1_第06讲_稳态误差与动态性能.mp4",
+          "duration": "8:30",
+          "stems": "自动控制理论1/第06讲_题目卡.png"
+        },
+        {
+          "number": "07",
+          "title": "状态反馈：极点配置与观测器",
+          "file": "自动控制理论1/自动控制理论1_第07讲_极点配置与观测器.mp4",
+          "duration": "7:13",
+          "stems": "自动控制理论1/第07讲_题目卡.png"
+        },
+        {
+          "number": "08",
+          "title": "根轨迹与频域校正设计",
+          "file": "自动控制理论1/自动控制理论1_第08讲_根轨迹与频域校正.mp4",
+          "duration": "6:40",
+          "stems": "自动控制理论1/第08讲_题目卡.png"
+        }
+      ]
+    },
+    {
+      "name": "运筹学",
+      "folder": "运筹学",
+      "outline_pages": 45,
+      "outline_stems": 66,
+      "episodes": [
+        {
+          "number": "01",
+          "title": "线性规划与单纯形",
+          "file": "运筹学/运筹学_第01讲_线性规划与单纯形.mp4",
+          "duration": "7:32",
+          "stems": "运筹学/第01讲_题目卡.png"
+        },
+        {
+          "number": "02",
+          "title": "对偶、灵敏度与影子价格",
+          "file": "运筹学/运筹学_第02讲_对偶灵敏度与影子价格.mp4",
+          "duration": "7:57",
+          "stems": "运筹学/第02讲_题目卡.png"
+        },
+        {
+          "number": "03",
+          "title": "整数规划",
+          "file": "运筹学/运筹学_第03讲_整数规划.mp4",
+          "duration": "7:37",
+          "stems": "运筹学/第03讲_题目卡.png"
+        },
+        {
+          "number": "04",
+          "title": "动态规划",
+          "file": "运筹学/运筹学_第04讲_动态规划.mp4",
+          "duration": "7:17",
+          "stems": "运筹学/第04讲_题目卡.png"
+        },
+        {
+          "number": "05",
+          "title": "非线性规划基础",
+          "file": "运筹学/运筹学_第05讲_非线性规划基础.mp4",
+          "duration": "6:52",
+          "stems": "运筹学/第05讲_题目卡.png"
+        },
+        {
+          "number": "06",
+          "title": "约束优化：KKT 与对偶",
+          "file": "运筹学/运筹学_第06讲_约束优化KKT与对偶.mp4",
+          "duration": "7:14",
+          "stems": "运筹学/第06讲_题目卡.png"
+        },
+        {
+          "number": "07",
+          "title": "图论与最短路",
+          "file": "运筹学/运筹学_第07讲_图论与最短路.mp4",
+          "duration": "7:58",
+          "stems": "运筹学/第07讲_题目卡.png"
+        },
+        {
+          "number": "08",
+          "title": "网络流、运输与指派",
+          "file": "运筹学/运筹学_第08讲_网络流运输与指派.mp4",
+          "duration": "8:12",
+          "stems": "运筹学/第08讲_题目卡.png"
+        }
+      ]
+    },
+    {
+      "name": "人工智能原理",
+      "folder": "人工智能原理",
+      "outline_pages": 50,
+      "outline_stems": 46,
+      "episodes": [
+        {
+          "number": "01",
+          "title": "绪论与无信息搜索",
+          "file": "人工智能原理/人工智能原理_第01讲_绪论与无信息搜索.mp4",
+          "duration": "10:36",
+          "stems": "人工智能原理/第01讲_题目卡.png"
+        },
+        {
+          "number": "02",
+          "title": "有信息搜索",
+          "file": "人工智能原理/人工智能原理_第02讲_有信息搜索.mp4",
+          "duration": "10:33",
+          "stems": "人工智能原理/第02讲_题目卡.png"
+        },
+        {
+          "number": "03",
+          "title": "约束满足问题",
+          "file": "人工智能原理/人工智能原理_第03讲_约束满足问题.mp4",
+          "duration": "10:49",
+          "stems": "人工智能原理/第03讲_题目卡.png"
+        },
+        {
+          "number": "04",
+          "title": "对抗搜索",
+          "file": "人工智能原理/人工智能原理_第04讲_对抗搜索.mp4",
+          "duration": "10:30",
+          "stems": "人工智能原理/第04讲_题目卡.png"
+        },
+        {
+          "number": "05",
+          "title": "线性回归与 Logistic 回归",
+          "file": "人工智能原理/人工智能原理_第05讲_线性回归与Logistic回归.mp4",
+          "duration": "10:15",
+          "stems": "人工智能原理/第05讲_题目卡.png"
+        },
+        {
+          "number": "06",
+          "title": "前馈神经网络与卷积神经网络",
+          "file": "人工智能原理/人工智能原理_第06讲_前馈神经网络与卷积神经网络.mp4",
+          "duration": "11:27",
+          "stems": "人工智能原理/第06讲_题目卡.png"
+        },
+        {
+          "number": "07",
+          "title": "循环神经网络与 LSTM/GRU",
+          "file": "人工智能原理/人工智能原理_第07讲_循环神经网络与LSTM-GRU.mp4",
+          "duration": "10:53",
+          "stems": "人工智能原理/第07讲_题目卡.png"
+        },
+        {
+          "number": "08",
+          "title": "Transformer 与注意力机制",
+          "file": "人工智能原理/人工智能原理_第08讲_Transformer与注意力机制.mp4",
+          "duration": "11:51",
+          "stems": "人工智能原理/第08讲_题目卡.png"
+        },
+        {
+          "number": "09",
+          "title": "马尔可夫决策过程与动态规划",
+          "file": "人工智能原理/人工智能原理_第09讲_马尔可夫决策过程与动态规划.mp4",
+          "duration": "10:39",
+          "stems": "人工智能原理/第09讲_题目卡.png"
+        },
+        {
+          "number": "10",
+          "title": "蒙特卡洛与时序差分",
+          "file": "人工智能原理/人工智能原理_第10讲_蒙特卡洛与时序差分.mp4",
+          "duration": "10:51",
+          "stems": "人工智能原理/第10讲_题目卡.png"
+        },
+        {
+          "number": "11",
+          "title": "价值近似与策略梯度",
+          "file": "人工智能原理/人工智能原理_第11讲_价值近似与策略梯度.mp4",
+          "duration": "10:24",
+          "stems": "人工智能原理/第11讲_题目卡.png"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6328,
+      "sha256": "322b07bc4a5c557b77d7aca6bbe1518d5247d6c375a24ab4a5a6eb7d0201e5a5"
+    },
+    {
+      "path": "index.html",
+      "bytes": 51512,
+      "sha256": "1b7abd2d130c2fa438be7250a19c2141dfc850340aa526d44691c9b0dd8afd3a"
+    },
+    {
+      "path": "skill/course-review-production/README.md",
+      "bytes": 3967,
+      "sha256": "4c0eb6353bca47b2d771b4331f5aa74e9a8da810823132037a96e9da2c300767"
+    },
+    {
+      "path": "skill/course-review-production/SKILL.md",
+      "bytes": 7185,
+      "sha256": "2a5cf07162f2f33f5aafec9d73e266b90f96c8651a5aa3b147e0ba4941d6b066"
+    },
+    {
+      "path": "skill/course-review-production/assets/pyproject.example.toml",
+      "bytes": 433,
+      "sha256": "bcfabc8b0cb9c35c2118ad122a705edbe776b03c8454a5007ece5e69ac65a656"
+    },
+    {
+      "path": "skill/course-review-production/assets/style_examples.jpg",
+      "bytes": 649430,
+      "sha256": "95374100a62707f19286dfbdeb1b86e678c4d6e9d8c55b4daad1096beca07370"
+    },
+    {
+      "path": "skill/course-review-production/assets/uv-wrapper.example.sh",
+      "bytes": 542,
+      "sha256": "3ab4c666157bac915e0b34838ad84abd12ee49212859655b19cb9c510bd1480b"
+    },
+    {
+      "path": "skill/course-review-production/references/example-series-plan-ai.md",
+      "bytes": 17568,
+      "sha256": "a9149469f2d781c19c333aeb405408890c0e0432cffe3fa6075137a939f73557"
+    },
+    {
+      "path": "skill/course-review-production/references/keysking-style.md",
+      "bytes": 12103,
+      "sha256": "9c4fa8264e8fdbed56d0e8ffcbc5a12f313f34e8810e6109d1a388c87e6fea22"
+    },
+    {
+      "path": "skill/course-review-production/references/lessons-learned.md",
+      "bytes": 8121,
+      "sha256": "50f75f83be4a209bce9c008f72d428133401ee24ff11d13f2fb6c9e1ea8502a8"
+    },
+    {
+      "path": "skill/course-review-production/references/pipeline.md",
+      "bytes": 13452,
+      "sha256": "f032ccb5111c3df6aa41652c14354ee98f31b4d4e8abcf469ab5704dccc1a417"
+    },
+    {
+      "path": "skill/course-review-production/references/prompt-templates.md",
+      "bytes": 5637,
+      "sha256": "67aff30d11f7f1d3e67d317be16b6320af4448163f2271c3ef602bcdba9529bb"
+    },
+    {
+      "path": "skill/course-review-production/references/quality-gates.md",
+      "bytes": 5921,
+      "sha256": "d80f76be1835265cae4e291e7d4d7f35bc29c1477f93c0525d3949e44d50f3ee"
+    },
+    {
+      "path": "skill/course-review-production/references/reference-series-plan.md",
+      "bytes": 8886,
+      "sha256": "9449a1d1a9837c18e10bf0d32fa4164c81379fc88aca718600181cb40973e4f2"
+    },
+    {
+      "path": "skill/course-review-production/references/tooling-and-sandbox.md",
+      "bytes": 7283,
+      "sha256": "f410363d014cf292a90ec43d7f648e8d2f660243e01e9a7b09a412c0939f719e"
+    },
+    {
+      "path": "skill/course-review-production/references/video-brief.md",
+      "bytes": 6895,
+      "sha256": "cf39482b6eedef4a18227016b81bdf57bd363f08d4762bfa7df4428c88378411"
+    },
+    {
+      "path": "skill/course-review-production/references/xt-cli/xt-cli-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "75ccf1cb4c478ef95a0a1ff202a9fed53b8891ad76c5079d98862f3150e9687d"
+    },
+    {
+      "path": "skill/course-review-production/references/xt-cli/xt-cli-NOTICE.txt",
+      "bytes": 789,
+      "sha256": "f7f7eea596226fc80d14beb8a50063ee0b9b4efac520228ffde5733ac1b01d95"
+    },
+    {
+      "path": "skill/course-review-production/references/xt-cli/xt-cli-SKILL.md",
+      "bytes": 5459,
+      "sha256": "84530433f1180098055691389133b36fcfe957ad3ceadb9ab9aad79f9f5ceae6"
+    },
+    {
+      "path": "skill/course-review-production/references/xt-cli/xt-cli-commands.md",
+      "bytes": 8810,
+      "sha256": "488c6c5d8de1c0129c33f0d3b2508ed869252a8ff59a902547eee09789b9b1a6"
+    },
+    {
+      "path": "skill/course-review-production/scripts/README.md",
+      "bytes": 2337,
+      "sha256": "5c809ec3e71e24223d3c1cfdc352d35d1d296123fcba2192ef0579eb116425ba"
+    },
+    {
+      "path": "skill/course-review-production/scripts/assemble_video.py",
+      "bytes": 3795,
+      "sha256": "cb88d5ddc8a035922d2e18c4e8a236d5e9ddfb97c600ef54faab3f088800627e"
+    },
+    {
+      "path": "skill/course-review-production/scripts/example_build_deliverables.py",
+      "bytes": 26924,
+      "sha256": "239a18e004ee34f90d562150359b15326fce7e8c1d6500867aaf13c2ad8c39fe"
+    },
+    {
+      "path": "skill/course-review-production/scripts/md_to_pdf.py",
+      "bytes": 3899,
+      "sha256": "cb09d1218889cf44dbe7face112f1a605ca418364854668a882ea50902537d79"
+    },
+    {
+      "path": "skill/course-review-production/scripts/prepare_courseware.py",
+      "bytes": 6084,
+      "sha256": "5f72fb26308a754c0a365c38752b039775e0d15b54704276a737037bf328daa9"
+    },
+    {
+      "path": "skill/course-review-production/scripts/qa_pdf.py",
+      "bytes": 2339,
+      "sha256": "29ed2a083ad7af8792cff9fb5c3c7e7f7a3d7f5e3c81218f9e38bb67fc23f6a8"
+    },
+    {
+      "path": "skill/course-review-production/scripts/qa_video.py",
+      "bytes": 4773,
+      "sha256": "448cccfd13c6259f08d91378b35c0e6c10d111ba9efa917678e270b3346e842e"
+    },
+    {
+      "path": "skill/course-review-production/scripts/serve_deliverables.py",
+      "bytes": 5388,
+      "sha256": "06d4bef6d28fd7bd0fc8618161b9e7eca0a6fc9685b35454fbdbb0a6f7a85874"
+    },
+    {
+      "path": "skill/course-review-production/scripts/sync_xt_courseware.py",
+      "bytes": 6881,
+      "sha256": "47fa40e4d20e6f412eb20de29cf7b47fd4e79d6fa178d9b8e37f954155e7590d"
+    },
+    {
+      "path": "skill/course-review-production/scripts/tts_sections.py",
+      "bytes": 6098,
+      "sha256": "12ab78b57781cfeaa7f6954b935400ad36cfa767ce2ccc2f342f29f4e25a56d4"
+    },
+    {
+      "path": "skill/course-review-production/templates/episode-prompt.md",
+      "bytes": 3979,
+      "sha256": "ce3c9086239b23ea6c3f3767b3a8cd133f67b73b964e09870502ed04816259fd"
+    },
+    {
+      "path": "skill/course-review-production/templates/outline-new-prompt.md",
+      "bytes": 3278,
+      "sha256": "690a1fa5a4ef802caff9f9b70e4b69a902c2c92fa1e0d14f8ae499a3e3636f4c"
+    },
+    {
+      "path": "skill/course-review-production/templates/outline-revision-prompt.md",
+      "bytes": 1978,
+      "sha256": "1eeda924f6cba21e9c52dc8e49fbcfcee0368f03f2b732cb46e088df71e350dd"
+    },
+    {
+      "path": "skill/course-review-production/templates/series-plan-template.md",
+      "bytes": 1157,
+      "sha256": "c17523916de8b8147c4606482d06134be5e31f68a7c7cab8c7802872b921d5d8"
+    },
+    {
+      "path": "skill/course-review-production/templates/storyboard.example.json",
+      "bytes": 1729,
+      "sha256": "4abb25c681173b1b8e2dd745a3eface98b15dd3f7f9abed1afb7ffc811e5bfcd"
+    },
+    {
+      "path": "skill/course-review-production/templates/style-revision-prompt.md",
+      "bytes": 1546,
+      "sha256": "788d7791a660fe920d89e02c3d01fb417e72552f29deb0439c754a05349541fb"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_期末复习提纲.md",
+      "bytes": 95302,
+      "sha256": "b60dc1dbd44078d18892c443ca7fbc3677f2a5ba6f3324777e497337776b2fd1"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_期末复习提纲.pdf",
+      "bytes": 534256,
+      "sha256": "70732856034534b59074aa98761c9ae8d958ad40b5f0924164af3f2dec8c750d"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第01讲_绪论与无信息搜索.mp4",
+      "bytes": 40552984,
+      "sha256": "93c89306fdce718b70dcf41265afd3a7c2efa5eb235cb1acb03b5bb60f2ad340"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第01讲_绪论与无信息搜索.srt",
+      "bytes": 13627,
+      "sha256": "00934f3e82419b45128a51b91cd9b4d129fb11c8d858063c35f59da1475b008a"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第02讲_有信息搜索.mp4",
+      "bytes": 47272555,
+      "sha256": "84c4b302c3be4da9f9af559d6bd09de67b48f986ce74e5078468f81c39c39d67"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第02讲_有信息搜索.srt",
+      "bytes": 13228,
+      "sha256": "218c90134580190546845605674459518099b19207ce591f30a8f34d650937b4"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第03讲_约束满足问题.mp4",
+      "bytes": 47554035,
+      "sha256": "95d16fb0f5919effeca7f1ba8f3045fafcb5be6d0fb771d6082035004a7ef989"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第03讲_约束满足问题.srt",
+      "bytes": 14341,
+      "sha256": "7818d2665bbf2a85b9875a531bbde88b1fb98f7082821f8349d50996729dfb00"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第04讲_对抗搜索.mp4",
+      "bytes": 35247805,
+      "sha256": "c9c0720ee6b84d4530801351da9dc09ad09a0fcddafc5e5445de44f313c1dd02"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第04讲_对抗搜索.srt",
+      "bytes": 13554,
+      "sha256": "88a8b5502a17381f7cd2d2611f76f331303ddfd1b29ec12e00bdcc8648036e25"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第05讲_线性回归与Logistic回归.mp4",
+      "bytes": 44270946,
+      "sha256": "dd72ed6ee5b0f15b5eb8d7067e4e9edea7abcb3870aa34bc8031ba57ee7a0106"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第05讲_线性回归与Logistic回归.srt",
+      "bytes": 12772,
+      "sha256": "7b6bf7d16978df5f58197079aabc67aba145e889b3e5deafcce1aeacecca56d7"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第06讲_前馈神经网络与卷积神经网络.mp4",
+      "bytes": 40079332,
+      "sha256": "3f4bfece31d3dfd1ad9ebdbfb9379a4aab7990e7ab43f393e26daa657dc8ff2a"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第06讲_前馈神经网络与卷积神经网络.srt",
+      "bytes": 15104,
+      "sha256": "f5c1a0c97ad52aa49fabd0480e8b3351a5ff143d8e9038bb0c7573496e626055"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第07讲_循环神经网络与LSTM-GRU.mp4",
+      "bytes": 41519338,
+      "sha256": "65ef3eb49fa75fafd3f788aff9105e84e372309907648148b00caf8a2c87ba09"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第07讲_循环神经网络与LSTM-GRU.srt",
+      "bytes": 14408,
+      "sha256": "d14d0142734f7b3e3f7c000403c593c23122239f1330ced11eaa69303387f492"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第08讲_Transformer与注意力机制.mp4",
+      "bytes": 30698591,
+      "sha256": "06af728b5f03e68299233da49a33bcd56ddba6e76ff9dd06409c2a93bb9cd092"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第08讲_Transformer与注意力机制.srt",
+      "bytes": 15639,
+      "sha256": "5fbbedd58ae68b64078e11dfa1fd8a9159b2bf5a2d6bf331156d765faef2597e"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第09讲_马尔可夫决策过程与动态规划.mp4",
+      "bytes": 37383100,
+      "sha256": "5afa67dd9176267d44457ff24de842c98d91782a583bcb756b37274ea80b00c9"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第09讲_马尔可夫决策过程与动态规划.srt",
+      "bytes": 13349,
+      "sha256": "61e15cf671a7e7c84e3dbd859129d74f2915bfe2b417f3c74ad79d256956ba67"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第10讲_蒙特卡洛与时序差分.mp4",
+      "bytes": 41343194,
+      "sha256": "4d951947bf4b5c238ef4ff00ebb6fcf7b0199397d93a9e41f465d5c1f2ad7f4c"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第10讲_蒙特卡洛与时序差分.srt",
+      "bytes": 14466,
+      "sha256": "02d00b1dfd6b37ed29f50f167062b24b901535329e5c9498d6a8c33b3a399e0b"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第11讲_价值近似与策略梯度.mp4",
+      "bytes": 43670282,
+      "sha256": "eeb25ef130a9436eb94204801292fdb667b07b9bf0eae86d6137a1e3c5eb5463"
+    },
+    {
+      "path": "人工智能原理/人工智能原理_第11讲_价值近似与策略梯度.srt",
+      "bytes": 13073,
+      "sha256": "a776f64a4ae07bbd7717e96c82b57c5ce9d04d4425e2ff6ad1022a17e89da3d2"
+    },
+    {
+      "path": "人工智能原理/制作记录/提示词/outline.md",
+      "bytes": 9119,
+      "sha256": "de4f828f0ad45d9ec59f8c564e68cdf8ff15f315119def7ec00844bcde6ea23c"
+    },
+    {
+      "path": "人工智能原理/制作记录/提示词/video-01.md",
+      "bytes": 7449,
+      "sha256": "cca2c319a3ff190ab60ef95c161f868fb44fd2ad932762c627223382f55f0ef4"
+    },
+    {
+      "path": "人工智能原理/制作记录/提示词/video-02.md",
+      "bytes": 7032,
+      "sha256": "25d484d1df37b6cfeeb3d2e77aee31fe2b9323157b30737c606133bfe2d22ec9"
+    },
+    {
+      "path": "人工智能原理/制作记录/提示词/video-03.md",
+      "bytes": 6568,
+      "sha256": "ce70e68e91c5f6ca1e6bc4fc8e38bd823a9da6aeb059fe67515ec7637cab568c"
+    },
+    {
+      "path": "人工智能原理/制作记录/提示词/video-04.md",
+      "bytes": 6557,
+      "sha256": "6fa864f13f01d4a688fbd528e92b40716fa448fc651ec438d1edf3f78be9ee67"
+    },
+    {
+      "path": "人工智能原理/制作记录/提示词/video-05.md",
+      "bytes": 7068,
+      "sha256": "cb6aba0c25fae1640d01188a74f0f2bc75764d06341a95092bbfeb316317493c"
+    },
+    {
+      "path": "人工智能原理/制作记录/提示词/video-06.md",
+      "bytes": 7119,
+      "sha256": "1c080f64cb3af13f1d37b0d251be0208a8ec5b1d0d56850fc95cc4312e582228"
+    },
+    {
+      "path": "人工智能原理/制作记录/提示词/video-07.md",
+      "bytes": 6928,
+      "sha256": "f916f023e8eddb98db7c809bf53f017cbeb950fd5d035f5b41373e52da8a9e2e"
+    },
+    {
+      "path": "人工智能原理/制作记录/提示词/video-08.md",
+      "bytes": 6862,
+      "sha256": "ca1f0e07406d6b1dadb717de698f7120c177da3ad6c010584664c0c412b5a1ea"
+    },
+    {
+      "path": "人工智能原理/制作记录/提示词/video-09.md",
+      "bytes": 6809,
+      "sha256": "eee20959d56f54e9a6ae27f968e4e49b1fa6cd811f5b80cbdc6fae73c100db60"
+    },
+    {
+      "path": "人工智能原理/制作记录/提示词/video-10.md",
+      "bytes": 6805,
+      "sha256": "c795070a504c6f2edaff6ecdef653dd8ff9229cfcdafca6db6ce6e530bd25f95"
+    },
+    {
+      "path": "人工智能原理/制作记录/提示词/video-11.md",
+      "bytes": 7176,
+      "sha256": "0f78c02770d46c22372830fb496ae139fd52c5f975b2bb4bc07ce29fb4bae59b"
+    },
+    {
+      "path": "人工智能原理/制作记录/提纲_数值复核.py",
+      "bytes": 12970,
+      "sha256": "adc64b29c79f14e86b56d76a93942d51a6068249b3d1402224c0fada24e5052c"
+    },
+    {
+      "path": "人工智能原理/制作记录/提纲_题干检查.py",
+      "bytes": 4349,
+      "sha256": "ae45d2415daf2890afdbaa455176667524a91eef9d22af126e0567a6733072ca"
+    },
+    {
+      "path": "人工智能原理/制作记录/提纲制作报告.md",
+      "bytes": 15717,
+      "sha256": "fb2d84da52e8272be645f1ea505297ece17fd942e24cd28a4bc29dc4d0b03ac3"
+    },
+    {
+      "path": "人工智能原理/制作记录/第01讲_制作说明.md",
+      "bytes": 13459,
+      "sha256": "97dd241a6aa1ba702965c3b5f0663b5341906ed6448944699c01d186d214841f"
+    },
+    {
+      "path": "人工智能原理/制作记录/第01讲_核验报告.md",
+      "bytes": 7861,
+      "sha256": "b5513cbd57ab453f6f0c9325460c0099388fe21c7e87a2c82f4aefb402e97ad6"
+    },
+    {
+      "path": "人工智能原理/制作记录/第02讲_制作说明.md",
+      "bytes": 8040,
+      "sha256": "dc9d9498503e281acf229cda7259adb32bed269b0fd2bf612a4f426bf8933007"
+    },
+    {
+      "path": "人工智能原理/制作记录/第02讲_核验报告.md",
+      "bytes": 5519,
+      "sha256": "e15ceed6c7ea4d36412dc08d593fd430da4c11a73182be9ce1e0775425e39679"
+    },
+    {
+      "path": "人工智能原理/制作记录/第03讲_制作说明.md",
+      "bytes": 6476,
+      "sha256": "9f70c901fb4c987c755e54721dbdaee896e87f6437f26b6263f3baea837ba075"
+    },
+    {
+      "path": "人工智能原理/制作记录/第03讲_核验报告.md",
+      "bytes": 6162,
+      "sha256": "ecd94c36892aafefbcfdbb1f2bf316d5dbc435fe5a6de3f129fcab26aa0f4101"
+    },
+    {
+      "path": "人工智能原理/制作记录/第04讲_制作说明.md",
+      "bytes": 6701,
+      "sha256": "af2ccd73fd5d1ff58ec05f1a522b80ac23348201b7f201404633f668fb11ddf0"
+    },
+    {
+      "path": "人工智能原理/制作记录/第04讲_核验报告.md",
+      "bytes": 7331,
+      "sha256": "52e2f7b53f70ca550e3aa648d0851b265b1a00eb70f9531608b56491abf22e36"
+    },
+    {
+      "path": "人工智能原理/制作记录/第05讲_制作说明.md",
+      "bytes": 9653,
+      "sha256": "6e6b3dea2095a02b5a68e7176eaffca4dda15d1a2fdd33ff638a555bfd90af0b"
+    },
+    {
+      "path": "人工智能原理/制作记录/第05讲_核验报告.md",
+      "bytes": 5413,
+      "sha256": "b6070a162aec5374c35dab1d3b952b3dffae64ed5eb628d0f657f20016b14143"
+    },
+    {
+      "path": "人工智能原理/制作记录/第06讲_制作说明.md",
+      "bytes": 9277,
+      "sha256": "a2f8a99f7a4827b1e0f5126c02f0bfa80ad9dccb0c29f4f419eb98ece9da2aed"
+    },
+    {
+      "path": "人工智能原理/制作记录/第06讲_核验报告.md",
+      "bytes": 7250,
+      "sha256": "d09f2cd88c34d478a4f6550f90cb3dd19bbbb44086f6ee7fc2e38d94801c9cf1"
+    },
+    {
+      "path": "人工智能原理/制作记录/第07讲_制作说明.md",
+      "bytes": 7590,
+      "sha256": "916f64180824bcc38d361d0b5b18ec6ce3a948bac84181693fc80a4cc85b22b4"
+    },
+    {
+      "path": "人工智能原理/制作记录/第07讲_核验报告.md",
+      "bytes": 6506,
+      "sha256": "d2f692041bc82e895beb5b17599c81f85f461e3dccb78bdeaf1ef3d70f976954"
+    },
+    {
+      "path": "人工智能原理/制作记录/第08讲_制作说明.md",
+      "bytes": 6439,
+      "sha256": "ca6e19bfaf9bf6520d83cc23c50ab5011f33af86e7535af95dce4db0b4f46b37"
+    },
+    {
+      "path": "人工智能原理/制作记录/第08讲_核验报告.md",
+      "bytes": 5450,
+      "sha256": "ed4155cfbb3a9aa41ff242508480180f6c04ea6b6ce620f418811ec9c5252ead"
+    },
+    {
+      "path": "人工智能原理/制作记录/第09讲_制作说明.md",
+      "bytes": 8278,
+      "sha256": "a2a114593dba8c55ead1ec50d60ecb27573e6e03ee952baeb9c9cd29c2b97caa"
+    },
+    {
+      "path": "人工智能原理/制作记录/第09讲_核验报告.md",
+      "bytes": 5980,
+      "sha256": "a86797b03b64234c788c955957705d94232f14169ffea3fa94465340cc7296d6"
+    },
+    {
+      "path": "人工智能原理/制作记录/第10讲_制作说明.md",
+      "bytes": 7492,
+      "sha256": "fa9f41db5e682cfec00f22df745c96494aa9b34d08a35aae787e2b86f032af94"
+    },
+    {
+      "path": "人工智能原理/制作记录/第10讲_核验报告.md",
+      "bytes": 6050,
+      "sha256": "cf2824fb4caa1a33916f10eb7b920f59ec15bade625f81e16d5d7f370616d573"
+    },
+    {
+      "path": "人工智能原理/制作记录/第11讲_制作说明.md",
+      "bytes": 6566,
+      "sha256": "8aaf273b8668d139cf0121b0a650543fe5f862d597848a98186ff129f20dff15"
+    },
+    {
+      "path": "人工智能原理/制作记录/第11讲_核验报告.md",
+      "bytes": 6793,
+      "sha256": "38a77ff1ccd00572307c15205d193efbf72dd48272b865f634cd322841dc6d7c"
+    },
+    {
+      "path": "人工智能原理/制作记录/系列计划.md",
+      "bytes": 17568,
+      "sha256": "a9149469f2d781c19c333aeb405408890c0e0432cffe3fa6075137a939f73557"
+    },
+    {
+      "path": "人工智能原理/第01讲_封面.jpg",
+      "bytes": 115883,
+      "sha256": "c591319ee7d8a9833d1b8721a5052cf4effb3df0a6ac40366f809c5863f41670"
+    },
+    {
+      "path": "人工智能原理/第01讲_题目卡.png",
+      "bytes": 999847,
+      "sha256": "a866dc9f3b045e15de2824ee2f6a5e025f19b4f3d84b679f25c4821bce8fa5ac"
+    },
+    {
+      "path": "人工智能原理/第02讲_封面.jpg",
+      "bytes": 107445,
+      "sha256": "e8e01be7828b048a64d673a6c6cbb94fc6eb69f0e44bbdf00c076b29501917f5"
+    },
+    {
+      "path": "人工智能原理/第02讲_题目卡.png",
+      "bytes": 1004893,
+      "sha256": "39c4528719c43044566d0bd68751fde8d690038fb66c1c1f064e2a2a80740b13"
+    },
+    {
+      "path": "人工智能原理/第03讲_封面.jpg",
+      "bytes": 89938,
+      "sha256": "517c94a947d3592c2df8324e50d6d107a6e90407ff85dfbbe21ab2c8118e7a57"
+    },
+    {
+      "path": "人工智能原理/第03讲_题目卡.png",
+      "bytes": 1017434,
+      "sha256": "7d6b4b580a7e941b8919475a20a2b65dff277ee5f5f42cf663e58307628120ef"
+    },
+    {
+      "path": "人工智能原理/第04讲_封面.jpg",
+      "bytes": 187006,
+      "sha256": "abe49fac8b010808ea13127e3786d2cb1be31446f6c4bc9015c576f8e2b0c15a"
+    },
+    {
+      "path": "人工智能原理/第04讲_题目卡.png",
+      "bytes": 1257793,
+      "sha256": "3b933cbd6a495ef87f47a5e2f84b64d6314e9e1340b7d9b4d6a1e42378dc735c"
+    },
+    {
+      "path": "人工智能原理/第05讲_封面.jpg",
+      "bytes": 144258,
+      "sha256": "96e86e353a71941056cc2f99cfdda51d5ba412572e49d3558f5eeec2e0147a9a"
+    },
+    {
+      "path": "人工智能原理/第05讲_题目卡.png",
+      "bytes": 762345,
+      "sha256": "9f166402c3ce0861f99fabdfde0a6c242333cfce2afdbbffc28c484cb3f5a1d7"
+    },
+    {
+      "path": "人工智能原理/第06讲_封面.jpg",
+      "bytes": 123857,
+      "sha256": "0aae0a92a70b037df4b1dae3852c1a79b8e798ab5a4a9e4f967b8fb5ff4324ff"
+    },
+    {
+      "path": "人工智能原理/第06讲_题目卡.png",
+      "bytes": 738762,
+      "sha256": "461077ec13a80a0fa53b0cfaf3c167925083763b911ae70d8f37d502d634cd3a"
+    },
+    {
+      "path": "人工智能原理/第07讲_封面.jpg",
+      "bytes": 124168,
+      "sha256": "20d6c75be94a0000e2ccd2912fc5db4c97be693923a30bb48b08e1b384f825a7"
+    },
+    {
+      "path": "人工智能原理/第07讲_题目卡.png",
+      "bytes": 754442,
+      "sha256": "8e410dc7eed3c398a08b0fbb1d6d56c4295df758d5d7d70ead965b8453d8db95"
+    },
+    {
+      "path": "人工智能原理/第08讲_封面.jpg",
+      "bytes": 133057,
+      "sha256": "4e128b1c986f2e7b103c6fc5a460b02dc911ef3457da63800f7fd661ecc9dbbb"
+    },
+    {
+      "path": "人工智能原理/第08讲_题目卡.png",
+      "bytes": 836456,
+      "sha256": "c8b5abb032ff25327fa8ff6ea2e033d63fb4aa86f16f57e545cb31e273c2fdf6"
+    },
+    {
+      "path": "人工智能原理/第09讲_封面.jpg",
+      "bytes": 101527,
+      "sha256": "9b816475480ed92c0d0e79cab6129c318a63bd36392bdd614f47cfb42dca632e"
+    },
+    {
+      "path": "人工智能原理/第09讲_题目卡.png",
+      "bytes": 757373,
+      "sha256": "bf17d79a74af3042c502df4703bd3eb54ebebe4f3fe3a3d3080088cd2945fc07"
+    },
+    {
+      "path": "人工智能原理/第10讲_封面.jpg",
+      "bytes": 154921,
+      "sha256": "9921406f8203ee59b59c837548b574ff02438f5dcf92abb4215342083e480827"
+    },
+    {
+      "path": "人工智能原理/第10讲_题目卡.png",
+      "bytes": 1180499,
+      "sha256": "3c01d1ba0fe882db3019b5c412c86fbbf5799d2935bd504eba741c343d279ddc"
+    },
+    {
+      "path": "人工智能原理/第11讲_封面.jpg",
+      "bytes": 124839,
+      "sha256": "05f816ba78762b99d8015fb0ebd98cb83a605ae63bc4049434f402ee5ca0f559"
+    },
+    {
+      "path": "人工智能原理/第11讲_题目卡.png",
+      "bytes": 775869,
+      "sha256": "d638c75959725e512207c292ed0b3c333b6406fa3ff26f43b19f8ed0801c7c00"
+    },
+    {
+      "path": "自动控制理论1/制作记录/第01讲_制作说明.md",
+      "bytes": 6383,
+      "sha256": "1aad462ba7cf3cc8a3a5a5f6b45d6402b894d7efacaf12866c6cc7e6f53c7b95"
+    },
+    {
+      "path": "自动控制理论1/制作记录/第01讲_核验报告.md",
+      "bytes": 4791,
+      "sha256": "8b2532945e2850359d03628a89101752b62dba03ce3898e30b90c89ba2a978f1"
+    },
+    {
+      "path": "自动控制理论1/制作记录/第02讲_制作说明.md",
+      "bytes": 11197,
+      "sha256": "65b6ec24855c72c26df658a3b9db3efd3d25f046acfaea30239a186763fd68dd"
+    },
+    {
+      "path": "自动控制理论1/制作记录/第02讲_核验报告.md",
+      "bytes": 4989,
+      "sha256": "9147ce704ebb8d40760c907d7b1a75c0d4e45f8a0e47b0646d1b7107ee8ab0b0"
+    },
+    {
+      "path": "自动控制理论1/制作记录/第03讲_制作说明.md",
+      "bytes": 10468,
+      "sha256": "c338b67b00c02b47710b2bbd5f23fa35a03edebb92b1cd9053c9898f6b3d32c9"
+    },
+    {
+      "path": "自动控制理论1/制作记录/第03讲_核验报告.md",
+      "bytes": 5443,
+      "sha256": "b4587f33057073e7f93239b4bb2b2f2c29270a6f166f621a44b494d2e881e2ab"
+    },
+    {
+      "path": "自动控制理论1/制作记录/第04讲_制作说明.md",
+      "bytes": 10092,
+      "sha256": "0f281c209fd4579848c4eac0cc5c56eae57188e3de513c4a9b119ed413f34eaf"
+    },
+    {
+      "path": "自动控制理论1/制作记录/第04讲_核验报告.md",
+      "bytes": 5946,
+      "sha256": "bf3b42e650862103622a964c150026c9bbdc5aabb1d840159e002b5e29a6ae6a"
+    },
+    {
+      "path": "自动控制理论1/制作记录/第05讲_制作说明.md",
+      "bytes": 8244,
+      "sha256": "e39de6452bc2848864c664c3e4405b26693e8a895698633d4acb0bfd7ce194ba"
+    },
+    {
+      "path": "自动控制理论1/制作记录/第05讲_核验报告.md",
+      "bytes": 4309,
+      "sha256": "00d2a476c40b0323b653b030c75620261968284e6e9d349a1b440c17d97825c8"
+    },
+    {
+      "path": "自动控制理论1/制作记录/第06讲_制作说明.md",
+      "bytes": 8592,
+      "sha256": "6a8649e2b77117bffb38d512a0ed407b6dc7481fa5df4aef3d9b8f65c667c7db"
+    },
+    {
+      "path": "自动控制理论1/制作记录/第06讲_核验报告.md",
+      "bytes": 3919,
+      "sha256": "9970060af30e9c8078836a8234fa5e32d8448e3640b4cb0eb7976025f58781cf"
+    },
+    {
+      "path": "自动控制理论1/制作记录/第07讲_制作说明.md",
+      "bytes": 13811,
+      "sha256": "064c0640650ff94cbdf34f2ef990cc7c594a4791d2cc505018d2627e17527906"
+    },
+    {
+      "path": "自动控制理论1/制作记录/第07讲_核验报告.md",
+      "bytes": 5881,
+      "sha256": "b6157495c5807bc1ffd6fbd0328bc9a0c96cd3d20e37a1199916bcdabe3880d6"
+    },
+    {
+      "path": "自动控制理论1/制作记录/第08讲_制作说明.md",
+      "bytes": 10185,
+      "sha256": "81c5b426dcdcc853dfe5bede39b6564485216d4c6db22a2162b490cdaf989031"
+    },
+    {
+      "path": "自动控制理论1/制作记录/第08讲_核验报告.md",
+      "bytes": 4237,
+      "sha256": "1f702a39c78a2a11e5b0c1bf5ea3dcafdb342e2edf993c761af30229e35cdd8b"
+    },
+    {
+      "path": "自动控制理论1/第01讲_封面.jpg",
+      "bytes": 114375,
+      "sha256": "712059c765fe403fb4a7f7ba8c322a1b2fa3ba1920c0a7917333afbac2bd4b51"
+    },
+    {
+      "path": "自动控制理论1/第01讲_题目卡.png",
+      "bytes": 682645,
+      "sha256": "f9c5d25c6a9a6264a6ecce441d6f43cc8dfdd4a408354831493f23217fdf4db7"
+    },
+    {
+      "path": "自动控制理论1/第02讲_封面.jpg",
+      "bytes": 142892,
+      "sha256": "a1e759e0641c41be56f3e73386223b1f9c436c043545514d5536593b66a2bce2"
+    },
+    {
+      "path": "自动控制理论1/第02讲_题目卡.png",
+      "bytes": 602540,
+      "sha256": "ca21723a5f1bc7c13ce88b63e4fefb07558362a2111488b5cd18c2e40a342e04"
+    },
+    {
+      "path": "自动控制理论1/第03讲_封面.jpg",
+      "bytes": 102536,
+      "sha256": "9691c6624813efdfcb6154f4ca1f78f41bfcec5c2e90f8662536719b642cf347"
+    },
+    {
+      "path": "自动控制理论1/第03讲_题目卡.png",
+      "bytes": 635583,
+      "sha256": "913d4ff45f65503ef84b7ad438a281f64a1cc4d9fb8797995d3755b61308c16f"
+    },
+    {
+      "path": "自动控制理论1/第04讲_封面.jpg",
+      "bytes": 151524,
+      "sha256": "9523aa707fb731d3deb0767380a81ba1d059d00a40884be898d1423372909480"
+    },
+    {
+      "path": "自动控制理论1/第04讲_题目卡.png",
+      "bytes": 546263,
+      "sha256": "8fbc0244da100a6e8007c863ffe3c83a0b251060baac95631479b1b3ef896d41"
+    },
+    {
+      "path": "自动控制理论1/第05讲_封面.jpg",
+      "bytes": 108701,
+      "sha256": "28d864cd297216e707b3d90572c96c5920f7ed204ae5cb57ff4ffdfa021ddb63"
+    },
+    {
+      "path": "自动控制理论1/第05讲_题目卡.png",
+      "bytes": 605311,
+      "sha256": "73a182c74e35a220574df7d8078341dd60c709a6f41149bf9e1f1cf0a511bf6f"
+    },
+    {
+      "path": "自动控制理论1/第06讲_封面.jpg",
+      "bytes": 92757,
+      "sha256": "5aaa0a26ab09c05e095d2602bcb0f4ed6eb52fc2a9de58b198d4b4fad3be55af"
+    },
+    {
+      "path": "自动控制理论1/第06讲_题目卡.png",
+      "bytes": 889546,
+      "sha256": "2721ee3fb04ab832a8e825331008a2f346ebc5a4ef2716c4c66a3de1730b33d2"
+    },
+    {
+      "path": "自动控制理论1/第07讲_封面.jpg",
+      "bytes": 168470,
+      "sha256": "c6107bd58258e516b441cb59857814e6a57346a3f79d13b081334352f49b0c33"
+    },
+    {
+      "path": "自动控制理论1/第07讲_题目卡.png",
+      "bytes": 659407,
+      "sha256": "99c78bfa3e280602545d1233ffd6e7fd314ee260689a390bc8f2715b0431f1a3"
+    },
+    {
+      "path": "自动控制理论1/第08讲_封面.jpg",
+      "bytes": 101269,
+      "sha256": "24a97203bc9bc66573f0c0f369810bf1df5dd76339ce16fcd9ca3a8cf72b949b"
+    },
+    {
+      "path": "自动控制理论1/第08讲_题目卡.png",
+      "bytes": 924235,
+      "sha256": "82b67f9f2a117967db1dff39096ab0a16df7e7018e99b42d31bf01fa68309585"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_期末复习提纲_修订版.md",
+      "bytes": 86168,
+      "sha256": "558b1cb0a891285773e2cd8f82070a074bd658777d2f33720f787bce60ed10da"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_期末复习提纲_修订版.pdf",
+      "bytes": 602746,
+      "sha256": "1351210bb0602d83e31edcd68c21c0994a7bcbe21b3f4d96dd8dc7c03ce7842f"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_第01讲_模型I_微分方程到传递函数与框图.mp4",
+      "bytes": 18426091,
+      "sha256": "5f1516faae59223087bfe99f3fa60617cfb7f236e4ba46c385cbb0ad4c38493e"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_第01讲_模型I_微分方程到传递函数与框图.srt",
+      "bytes": 10260,
+      "sha256": "f0eaaada7c68496c8506fc495bc5d145e7feb81f14a20ccbc0689e6318763dd8"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_第02讲_模型II_状态空间与标准形.mp4",
+      "bytes": 19875733,
+      "sha256": "2e440b1d49a46fb1608dd13d88391466d0b087989978235b0175c2633480e59a"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_第02讲_模型II_状态空间与标准形.srt",
+      "bytes": 10261,
+      "sha256": "aad9ff4f44b1d58b11e713397a4e86b75ef78dc8dce934ade03585faaa237cda"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_第03讲_状态响应与结构性质.mp4",
+      "bytes": 18451809,
+      "sha256": "311c1dcead1a24489796b3af65f634730d4260f318f404ba2c99489978e88bbe"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_第03讲_状态响应与结构性质.srt",
+      "bytes": 9773,
+      "sha256": "c0093f697e3ab7ca7e5946c7d55d5c76448cd381c2710743e07bd70227430f87"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_第04讲_李雅普诺夫与Routh稳定性.mp4",
+      "bytes": 42623191,
+      "sha256": "89d98e1c101c79cc1c8df76b8ae6c9c61d7e4166ed8bca24f9100312e59b2f0f"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_第04讲_李雅普诺夫与Routh稳定性.srt",
+      "bytes": 9837,
+      "sha256": "83f3fe7c5ef6afb9ab10cf55560eb96a7b1ae76ae94b4d81f3c9368eeedb9437"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_第05讲_根轨迹与频域稳定性.mp4",
+      "bytes": 18481556,
+      "sha256": "f3e80c5a22b578d0f2c99a68115bc0f8e3946371b6ff153498fa35837d28b82f"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_第05讲_根轨迹与频域稳定性.srt",
+      "bytes": 10347,
+      "sha256": "217438ef4e5b4e181f7fea16345f2e2507a04c59e85f3754813a1bc47c8d8c0c"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_第06讲_稳态误差与动态性能.mp4",
+      "bytes": 18389289,
+      "sha256": "3e21419d6bc6e22e9f63089e45b6ba0778b6eb91da989884ab0e1f0e9689ae90"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_第06讲_稳态误差与动态性能.srt",
+      "bytes": 11053,
+      "sha256": "b5a86c712fd72960de2ab388c6666ce6fa220c7007056832d3a754f6545c5bd8"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_第07讲_极点配置与观测器.mp4",
+      "bytes": 18744702,
+      "sha256": "6a864b5bfe603ec53f38407ba4c440537ce10f994f3f0976640ae532329ffb54"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_第07讲_极点配置与观测器.srt",
+      "bytes": 9606,
+      "sha256": "094c244a61aee7081fbaf794d9bffc79b7f45363e4151b572344686e767a4dd4"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_第08讲_根轨迹与频域校正.mp4",
+      "bytes": 16547518,
+      "sha256": "c92afaae365bffa062042b9472f70922052e7b299fa0440a2367bdd0295768a3"
+    },
+    {
+      "path": "自动控制理论1/自动控制理论1_第08讲_根轨迹与频域校正.srt",
+      "bytes": 8254,
+      "sha256": "82d7d1b4290109d3ee911747a25095eb3cffc513039b5b0d80299cdff4c4b15d"
+    },
+    {
+      "path": "运筹学/制作记录/第01讲_制作说明.md",
+      "bytes": 10182,
+      "sha256": "eac8456be15e9d1775f98719ffecf5b92912f5dc026b76781ca69fc548c56e98"
+    },
+    {
+      "path": "运筹学/制作记录/第01讲_核验报告.md",
+      "bytes": 4224,
+      "sha256": "86c6fc338eea6d94edd9bfe9345d2f1aefe3e6dd804f2d8cc2832e39057fa9ce"
+    },
+    {
+      "path": "运筹学/制作记录/第02讲_制作说明.md",
+      "bytes": 7442,
+      "sha256": "1e4c8096dd42283ecd51c5c6bd7d78c9a6eabf3cf462170e972a389f67e07185"
+    },
+    {
+      "path": "运筹学/制作记录/第02讲_核验报告.md",
+      "bytes": 4382,
+      "sha256": "f800ad2f9145df8ef4e4a20e3a8dd4ed0ad0cef3320ad1d490c1a241d0829018"
+    },
+    {
+      "path": "运筹学/制作记录/第03讲_制作说明.md",
+      "bytes": 7730,
+      "sha256": "521ccc0f677e4a2aac60a6046fb621ae170d475e7c97b04145e4700cb6145014"
+    },
+    {
+      "path": "运筹学/制作记录/第03讲_核验报告.md",
+      "bytes": 4383,
+      "sha256": "435fe515ecd1cb3db9f585911854670d79c889b021a5462040ec60dc17bc02ac"
+    },
+    {
+      "path": "运筹学/制作记录/第04讲_制作说明.md",
+      "bytes": 8995,
+      "sha256": "594665bbefbb9afa15b9958c3354dc5c53cbf1ad2370330ae473d0cb77ace22c"
+    },
+    {
+      "path": "运筹学/制作记录/第04讲_核验报告.md",
+      "bytes": 5326,
+      "sha256": "8611c1a408dbab51b045194f2ebdf25b770a125b0b6722984cf0f49b083cd5a6"
+    },
+    {
+      "path": "运筹学/制作记录/第05讲_制作说明.md",
+      "bytes": 11209,
+      "sha256": "056a9acccd81bd41f5ad250b9ae9970ac6750faada22957a32f06cd38a98d344"
+    },
+    {
+      "path": "运筹学/制作记录/第05讲_核验报告.md",
+      "bytes": 5585,
+      "sha256": "788b60de762635a34071f4ecc47e2598277188bd9922869675dfdbbf17c4a1bf"
+    },
+    {
+      "path": "运筹学/制作记录/第06讲_制作说明.md",
+      "bytes": 11484,
+      "sha256": "18552cff1dd395b4c4dcc8b39a7e4f02e206c61a5ba72e4c2a590c210ef76566"
+    },
+    {
+      "path": "运筹学/制作记录/第06讲_核验报告.md",
+      "bytes": 5969,
+      "sha256": "e35e58d0b3dded25870d7c48c1801468efa054f0fbd4fea01a42a184b3df561b"
+    },
+    {
+      "path": "运筹学/制作记录/第07讲_制作说明.md",
+      "bytes": 9184,
+      "sha256": "4969f56d5ef80c76c9e7d37b3a90b89a857ded5dcd1bfba8f3d9a45a5f023582"
+    },
+    {
+      "path": "运筹学/制作记录/第07讲_核验报告.md",
+      "bytes": 5276,
+      "sha256": "56f499193b5a30fc04d8525422f52c2b13ddb029ab5db68814f1612d10fe33f6"
+    },
+    {
+      "path": "运筹学/制作记录/第08讲_制作说明.md",
+      "bytes": 9049,
+      "sha256": "e2302da17e9950fd2ea2167e6493d2645438f8f415bbc6c49bbbbe83bd78f522"
+    },
+    {
+      "path": "运筹学/制作记录/第08讲_核验报告.md",
+      "bytes": 5500,
+      "sha256": "cc5c42a3ca0c79ac1c737329c615b78c517913bdb736e9d8cb4f0f28e3e4b4de"
+    },
+    {
+      "path": "运筹学/第01讲_封面.jpg",
+      "bytes": 172137,
+      "sha256": "373e88bbd833144dff2d6fd0bf4c99d3231a360233563cc07c5058f82fbe81c9"
+    },
+    {
+      "path": "运筹学/第01讲_题目卡.png",
+      "bytes": 576881,
+      "sha256": "b2f37c5680733936b83b5de6c3b57c5b814b7605f0f8fff760163a6d725c90e4"
+    },
+    {
+      "path": "运筹学/第02讲_封面.jpg",
+      "bytes": 143640,
+      "sha256": "67302ed780b8f69a20d1970cfcf878b6236257d8766a856c56c06c109455298a"
+    },
+    {
+      "path": "运筹学/第02讲_题目卡.png",
+      "bytes": 622836,
+      "sha256": "ead6819aea334d92cf76c06c69b1dd3909b316dc10678412dd36f5e8c9afff48"
+    },
+    {
+      "path": "运筹学/第03讲_封面.jpg",
+      "bytes": 99899,
+      "sha256": "515d9a5eb589e6d70603651a5e4f87471512f171b3a4d6cd405e11106b44f8d4"
+    },
+    {
+      "path": "运筹学/第03讲_题目卡.png",
+      "bytes": 449117,
+      "sha256": "e3397261bd3885d44dd79417265cbbf096aca36486bb71f48257256896ffe68b"
+    },
+    {
+      "path": "运筹学/第04讲_封面.jpg",
+      "bytes": 87798,
+      "sha256": "80b3b1d17dc6f06f3aa12f6a0293dc933a1595e78c1e2dc865fff5518828bc9b"
+    },
+    {
+      "path": "运筹学/第04讲_题目卡.png",
+      "bytes": 994084,
+      "sha256": "4d79bebcebc3a11973dd8187719ef58ed515bdf30b80e288f46735e2feca6a49"
+    },
+    {
+      "path": "运筹学/第05讲_封面.jpg",
+      "bytes": 148103,
+      "sha256": "db9f8a4887952419398d595620c3d3c7de3102b1a7e05df2cbbfcd0b698432c8"
+    },
+    {
+      "path": "运筹学/第05讲_题目卡.png",
+      "bytes": 733933,
+      "sha256": "399a5e1294c8d8808bd75bfa98f9866525839724b2684053c3e9599ff9ec8ab9"
+    },
+    {
+      "path": "运筹学/第06讲_封面.jpg",
+      "bytes": 88621,
+      "sha256": "4dd2e0876fe459f22b000cbb5b93c857851ac6cdaa01cdcbd4e73edead387638"
+    },
+    {
+      "path": "运筹学/第06讲_题目卡.png",
+      "bytes": 487509,
+      "sha256": "b0c4439594125a581e5920f5383b6987eb4cea61018c06995dd192dc04923d96"
+    },
+    {
+      "path": "运筹学/第07讲_封面.jpg",
+      "bytes": 163031,
+      "sha256": "5da32f978e9855db5e7318cd0587df7ef835de8646eddb96fc2adbeba7e7cfb5"
+    },
+    {
+      "path": "运筹学/第07讲_题目卡.png",
+      "bytes": 766610,
+      "sha256": "a96352d502d65594b4ebf18fde39cb4583a2674b25d60a4273bc403851b269c2"
+    },
+    {
+      "path": "运筹学/第08讲_封面.jpg",
+      "bytes": 147787,
+      "sha256": "517e06063dd1da7dd37ba22fa508b32802d453bd962fb6a4d665193a288a9658"
+    },
+    {
+      "path": "运筹学/第08讲_题目卡.png",
+      "bytes": 695344,
+      "sha256": "af87f6954d8bcbef237ea19bcfd390ab2d873fb7d8c25dbdc699f1ea8d721c12"
+    },
+    {
+      "path": "运筹学/运筹学_期末复习提纲_修订版.md",
+      "bytes": 100816,
+      "sha256": "42315504d5dcd954523c1ca1b2d05e3c41b17e2f1d31523e868f708a75c61aee"
+    },
+    {
+      "path": "运筹学/运筹学_期末复习提纲_修订版.pdf",
+      "bytes": 496952,
+      "sha256": "b34e707104632e3bc7aeab571c400c3e91f2b5c3dc5ec6c31722288cbde94f47"
+    },
+    {
+      "path": "运筹学/运筹学_第01讲_线性规划与单纯形.mp4",
+      "bytes": 19909709,
+      "sha256": "2f1cf25370556f45e7a999d4f5699ed1447ff2bd32aa673b022513930db9f0f7"
+    },
+    {
+      "path": "运筹学/运筹学_第01讲_线性规划与单纯形.srt",
+      "bytes": 9516,
+      "sha256": "dd95ac603f8375d090f01dd550e33d82265d19cee0552a20a47df0c4f748da87"
+    },
+    {
+      "path": "运筹学/运筹学_第02讲_对偶灵敏度与影子价格.mp4",
+      "bytes": 41216507,
+      "sha256": "779e85a3181b77afad0caecaf28051228a2ff8361a203ee487febfbef5332056"
+    },
+    {
+      "path": "运筹学/运筹学_第02讲_对偶灵敏度与影子价格.srt",
+      "bytes": 10421,
+      "sha256": "747a59c190719902fec49fdc921871c241b290bc1696c7cbe3609d6b5b4888cb"
+    },
+    {
+      "path": "运筹学/运筹学_第03讲_整数规划.mp4",
+      "bytes": 17806867,
+      "sha256": "3b6b722028fcff87db72dca2c19a9588e2834740f20753a06bd5298e56e2c020"
+    },
+    {
+      "path": "运筹学/运筹学_第03讲_整数规划.srt",
+      "bytes": 9918,
+      "sha256": "db132c07f514c03291893eacc5ca06053980c9ea2f2a61525d65ccefdeee405d"
+    },
+    {
+      "path": "运筹学/运筹学_第04讲_动态规划.mp4",
+      "bytes": 19726352,
+      "sha256": "1ff9da4a8ab4ca59145bd4458de8404567a0e09eb69df648336a98e4a1cfe44f"
+    },
+    {
+      "path": "运筹学/运筹学_第04讲_动态规划.srt",
+      "bytes": 9468,
+      "sha256": "428b4ea5423b5c472ebf3c7482eaa261f5d96786b014b74b8bc7a51968e78aee"
+    },
+    {
+      "path": "运筹学/运筹学_第05讲_非线性规划基础.mp4",
+      "bytes": 18522890,
+      "sha256": "a3ac8fad8d734af57c82e29c977b067d00ef6d5b230c331b06fafca5fc2cb400"
+    },
+    {
+      "path": "运筹学/运筹学_第05讲_非线性规划基础.srt",
+      "bytes": 9255,
+      "sha256": "1c456eda64eafcfa7a92f8aae259942d18a9b2ab8e88dccff32085542c819c8e"
+    },
+    {
+      "path": "运筹学/运筹学_第06讲_约束优化KKT与对偶.mp4",
+      "bytes": 41737929,
+      "sha256": "47646ebc949d8e1c542b7e01a75cbe24570d79edaa1a2542ff8f54716a215d17"
+    },
+    {
+      "path": "运筹学/运筹学_第06讲_约束优化KKT与对偶.srt",
+      "bytes": 9239,
+      "sha256": "6209c5201d6149344a1b94ee76e15b9dfdc6fd8c0a8b6cf6b075807dfe5e93da"
+    },
+    {
+      "path": "运筹学/运筹学_第07讲_图论与最短路.mp4",
+      "bytes": 21157366,
+      "sha256": "85342d4cb4cb0f6c70a72c43b1be0ec9fa6625a12f2e5cd8a0d9476e070bf974"
+    },
+    {
+      "path": "运筹学/运筹学_第07讲_图论与最短路.srt",
+      "bytes": 10588,
+      "sha256": "b530d4b359983c17f39fe555ff8b479eb340ce4b67ac8b8cfd29eba1c7ea709d"
+    },
+    {
+      "path": "运筹学/运筹学_第08讲_网络流运输与指派.mp4",
+      "bytes": 22412328,
+      "sha256": "05320d495672c9881c4ec31ebec647fe1fc556688e7b897321b16ecb1b7dff94"
+    },
+    {
+      "path": "运筹学/运筹学_第08讲_网络流运输与指派.srt",
+      "bytes": 10433,
+      "sha256": "b43c5fc181898cdfac682fcdeb18ee562bddb1a9d4cf3b5855923ce19164cd92"
+    }
+  ]
+}

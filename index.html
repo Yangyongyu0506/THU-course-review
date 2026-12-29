@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>期末复习资料包｜自动控制理论(1) · 运筹学 · 人工智能原理（27 讲）</title>
+<style>
+:root{--bg:#05090f;--panel:#0d1a28;--panel2:#102235;--ink:#eef6ff;--muted:#9db3c8;--line:#20364a;--cyan:#4fe3d0;--amber:#ffbf68;--violet:#a78bfa;--green:#7ee08b;--red:#ff7f93}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 700px at 12% -10%,#16344b 0%,rgba(22,52,75,0) 55%),var(--bg);color:var(--ink);font-family:"Noto Sans CJK SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.75}
+a{color:var(--cyan);text-decoration:none} a:hover{text-decoration:underline}
+.hero{max-width:1500px;margin:0 auto;padding:58px 6vw 34px;border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--cyan);font-size:13px;font-weight:700;letter-spacing:.16em}
+.hero h1{margin:10px 0 8px;font-size:clamp(34px,5vw,68px);line-height:1.12;letter-spacing:-.025em}
+.hero h1 span{display:inline-block}
+.hero h1 .w{color:#fff} .hero h1 .a{color:var(--amber)} .hero h1 .g{color:var(--green)}
+.hero p{color:var(--muted);font-size:clamp(16px,1.8vw,21px);max-width:980px;margin:0}
+.open-note{margin:18px 0 0;padding:12px 16px;border:1px solid var(--line);border-left:3px solid var(--amber);border-radius:10px;background:rgba(255,191,104,.06);color:#d6e2ed;font-size:14px}
+.open-note strong{color:var(--amber)}
+.open-note code{font-size:13px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.badge{border:1px solid var(--line);border-radius:999px;padding:7px 13px;color:#cfdfed;font-size:14px;background:rgba(255,255,255,.025)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:32px;padding:20px 22px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(140deg,var(--panel2),var(--panel))}
+.flow .node{border:1.5px solid var(--line);border-radius:12px;padding:11px 16px;font-weight:700;background:#08131f;color:#e8f4ff}
+.flow .node:nth-child(1){border-color:var(--violet)} .flow .node:nth-child(3){border-color:var(--cyan)} .flow .node:nth-child(5){border-color:var(--amber)} .flow .node:nth-child(7){border-color:var(--green)}
+.flow .arrow{color:var(--muted);font-size:20px}
+main{max-width:1500px;margin:0 auto;padding:28px 6vw 70px}
+.course{padding-top:52px}
+.course-head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(330px,.85fr);gap:28px;align-items:start}
+.course-title .kicker{color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.13em}
+.course h2{font-size:clamp(32px,3.6vw,50px);margin:4px 0 10px;letter-spacing:-.02em;color:#fff}
+.exam{color:var(--muted);font-size:15px;margin:0;max-width:740px}
+.outline-card{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:16px;padding:22px 24px;background:linear-gradient(140deg,var(--panel2),var(--panel));box-shadow:0 18px 50px rgba(0,0,0,.25)}
+.outline-kicker{color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.08em}
+.outline-title{font-size:22px;font-weight:700;margin-top:4px}
+.outline-stats{color:var(--accent2);font-weight:700;margin:8px 0}
+.outline-card p{color:var(--muted);font-size:14px;margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 8px}
+.chip{display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:7px 11px;color:#cfe1ee;background:#08131f;font-size:13px}
+.chip b{color:var(--accent);font-size:15px} .chip:hover{border-color:var(--accent);text-decoration:none}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin-top:20px}
+.video-card{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--panel);box-shadow:0 18px 50px rgba(0,0,0,.22);scroll-margin-top:22px}
+.video-frame{aspect-ratio:16/9;background:#02070d}
+.video-frame video{width:100%;height:100%;display:block;object-fit:cover}
+.video-body{padding:18px 21px 22px}
+.episode-tag{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;font-weight:700;letter-spacing:.03em}
+.episode-tag .num{color:var(--accent)}
+.video-body h3{font-size:22px;margin:4px 0 6px;line-height:1.35}
+.desc{color:var(--muted);margin:0 0 4px;font-size:14px}
+.examples{color:#cbdbe9;margin:0 0 15px;font-size:14px}
+.links{display:flex;flex-wrap:wrap;gap:9px;align-items:center}
+.btn{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:9px;padding:7px 11px;font-size:13px;color:#dceaf6}
+.btn:hover{border-color:var(--accent);text-decoration:none}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#031018;font-weight:700}
+.text-link{color:var(--muted);font-size:12px;margin-left:3px}
+.verify{margin-top:62px;border-top:1px solid var(--line);padding-top:30px}
+.verify h2{font-size:30px;margin:0 0 8px}
+.verify p{color:var(--muted);max-width:1100px}
+footer{max-width:1500px;margin:0 auto;padding:25px 6vw 45px;border-top:1px solid var(--line);color:#8199ae;font-size:14px}
+code{background:rgba(255,255,255,.05);border-radius:5px;padding:2px 6px;color:#cfe2f0}
+@media(max-width:980px){.course-head{grid-template-columns:1fr}.video-grid{grid-template-columns:1fr}.hero{padding-top:40px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="eyebrow">清华大学 · 2026 秋季期末复习</div>
+  <h1><span class="w">全课程</span> <span class="a">概念可视化</span><br><span class="g" style="font-size:.62em">自动控制理论(1) × 运筹学 × 人工智能原理</span></h1>
+  <p>自动控制理论(1) · 运筹学 · 人工智能原理：27 讲视频，三份共 130 页、150 个完整题干块的提纲。每一讲的例题都先完整读题，再进入可视化推导和实时实验。</p>
+  <p class="open-note"><strong>打开方式</strong>：本页托管在 GitHub Pages，视频与提纲可直接用完整浏览器打开；完整 1080p 原片在 <a href="https://github.com/Yangyongyu0506/THU-course-review/releases/tag/originals-1080p">GitHub Releases</a>。DeepSeek Harness 的侧栏 HTML 预览是沙盒，不适合用于验收本页。</p>
+  <div class="badges">
+    <span class="badge">27 讲 · 3 门课全覆盖</span>
+    <span class="badge">每讲完整题干卡</span>
+    <span class="badge">130 页提纲</span>
+    <span class="badge">150 个完整题干</span>
+    <span class="badge">Manim 实时实验台</span>
+    <span class="badge">keysking 工程可视化风格</span>
+    <span class="badge">uv 管理依赖</span>
+  </div>
+  <div class="flow" aria-label="制作流程">
+    <div class="node">网络学堂课件</div><div class="arrow">→</div>
+    <div class="node">xt-cli 同步</div><div class="arrow">→</div>
+    <div class="node">Codex 编写与核验</div><div class="arrow">→</div>
+    <div class="node">Manim + uv 制作</div><div class="arrow">→</div>
+    <div class="node">27 讲视频 + 3 份提纲</div>
+  </div>
+</header>
+<main>
+    <nav class="chips" aria-label="三门课导航">
+      <a class="chip" href="#auto" style="--accent:#4fe3d0"><b>01</b><span>自动控制理论(1)</span></a>
+      <a class="chip" href="#or" style="--accent:#ffbf68"><b>02</b><span>运筹学</span></a>
+      <a class="chip" href="#ai" style="--accent:#7ee08b"><b>03</b><span>人工智能原理</span></a>
+    </nav>
+
+    <section class="course" id="auto" style="--accent:#4fe3d0;--accent2:#ffbf68">
+      <header class="course-head">
+        <div class="course-title">
+          <div class="kicker">COURSE · 8 讲</div>
+          <h2>自动控制理论(1)</h2>
+          <p class="exam">期末考试 2027-01-05（周二）09:00–11:00，明理楼 321，闭卷，占总评 60%；考前答疑 2027-01-04，FIT 楼 3 区 615。</p>
+        </div>
+        <div class="outline-card">
+          <div class="outline-kicker">修订版期末复习提纲</div>
+          <div class="outline-title">自动控制理论(1)</div>
+          <div class="outline-stats">35 页 · 38 个完整题干 · 全部模块覆盖</div>
+          <p>30 道编号例题 + 8 道附练；所有题干自足，另附“配套八讲视频”导航与考点覆盖表。</p>
+          <div class="links">
+            <a class="btn primary" href="自动控制理论1/自动控制理论1_期末复习提纲_修订版.pdf">打开 PDF</a>
+            <a class="btn" href="自动控制理论1/自动控制理论1_期末复习提纲_修订版.md">Markdown</a>
+          </div>
+        </div>
+      </header>
+      <nav class="chips" aria-label="自动控制理论(1) 分讲导航"><a class="chip" href="#auto-01"><b>01</b><span>模型 I：从微分方程到传递函数与框图</span></a><a class="chip" href="#auto-02"><b>02</b><span>模型 II：状态空间与标准形</span></a><a class="chip" href="#auto-03"><b>03</b><span>状态响应与结构性质</span></a><a class="chip" href="#auto-04"><b>04</b><span>稳定性 I：李雅普诺夫与 Routh</span></a><a class="chip" href="#auto-05"><b>05</b><span>稳定性 II：根轨迹与频率特性</span></a><a class="chip" href="#auto-06"><b>06</b><span>稳态误差与动态性能</span></a><a class="chip" href="#auto-07"><b>07</b><span>状态反馈：极点配置与观测器</span></a><a class="chip" href="#auto-08"><b>08</b><span>根轨迹与频域校正设计</span></a></nav>
+      <div class="video-grid">
+    <article class="video-card" id="auto-01">
+      <div class="video-frame">
+        <video controls preload="none" poster="自动控制理论1/第01讲_封面.jpg">
+          <source src="自动控制理论1/自动控制理论1_第01讲_模型I_微分方程到传递函数与框图.mp4" type="video/mp4">
+          请打开 <a href="自动控制理论1/自动控制理论1_第01讲_模型I_微分方程到传递函数与框图.mp4">MP4</a>。
+        </video>
+      </div>
+      <div class="video-body">
+        <div class="episode-tag"><span class="num">AUTO-01</span><span>7:47</span></div>
+        <h3>模型 I：从微分方程到传递函数与框图</h3>
+        <p class="desc">拉氏/部分分式、微分方程建模、框图化简；信号沿回路流动。</p>
+        <p class="examples">例题：弹簧小车 ODE/传递函数/状态空间与前馈框图化简。</p>
+        <div class="links">
+          <a class="btn primary" href="自动控制理论1/自动控制理论1_第01讲_模型I_微分方程到传递函数与框图.mp4">打开视频</a>
+          <a class="btn" href="自动控制理论1/自动控制理论1_第01讲_模型I_微分方程到传递函数与框图.srt">字幕 SRT</a>
+          <a class="btn" href="自动控制理论1/第01讲_题目卡.png">题目卡</a>
+          <a class="text-link" href="自动控制理论1/制作记录/第01讲_制作说明.md">制作说明</a>
+          <a class="text-link" href="自动控制理论1/制作记录/第01讲_核验报告.md">核验报告</a>
+        </div>
+      </div>
+    </article>
+    <article class="video-card" id="auto-02">
+      <div class="video-frame">
+        <video controls preload="none" poster="自动控制理论1/第02讲_封面.jpg">
+          <source src="自动控制理论1/自动控制理论1_第02讲_模型II_状态空间与标准形.mp4" type="video/mp4">
+          请打开 <a href="自动控制理论1/自动控制理论1_第02讲_模型II_状态空间与标准形.mp4">MP4</a>。
+        </video>
+      </div>
+      <div class="video-body">
+        <div class="episode-tag"><span class="num">AUTO-02</span><span>7:55</span></div>
+        <h3>模型 II：状态空间与标准形</h3>
+        <p class="desc">四种能控/能观标准形、约当链、坐标变换与代数等价。</p>
+        <p class="examples">例题：同一传递函数的多种实现、约当/解耦实现。</p>
+        <div class="links">
+          <a class="btn primary" href="自动控制理论1/自动控制理论1_第02讲_模型II_状态空间与标准形.mp4">打开视频</a>
+          <a class="btn" href="自动控制理论1/自动控制理论1_第02讲_模型II_状态空间与标准形.srt">字幕 SRT</a>
+          <a class="btn" href="自动控制理论1/第02讲_题目卡.png">题目卡</a>
+          <a class="text-link" href="自动控制理论1/制作记录/第02讲_制作说明.md">制作说明</a>
+          <a class="text-link" href="自动控制理论1/制作记录/第02讲_核验报告.md">核验报告</a>
+        </div>
+      </div>
+    </article>
+    <article class="video-card" id="auto-03">
+      <div class="video-frame">
+        <video controls preload="none" poster="自动控制理论1/第03讲_封面.jpg">
+          <source src="自动控制理论1/自动控制理论1_第03讲_状态响应与结构性质.mp4" type="video/mp4">
+          请打开 <a href="自动控制理论1/自动控制理论1_第03讲_状态响应与结构性质.mp4">MP4</a>。
+        </video>
+      </div>
+      <div class="video-body">
+        <div class="episode-tag"><span class="num">AUTO-03</span><span>7:25</span></div>
+        <h3>状态响应与结构性质</h3>
+        <p class="desc">状态转移矩阵、受迫/自由响应、能控能观、结构分解和最小实现。</p>
+        <p class="examples">例题：同一矩阵的自由/受迫响应；三阶模型的最小实现。</p>
+        <div class="links">
+          <a class="btn primary" href="自动控制理论1/自动控制理论1_第03讲_状态响应与结构性质.mp4">打开视频</a>
+          <a class="btn" href="自动控制理论1/自动控制理论1_第03讲_状态响应与结构性质.srt">字幕 SRT</a>
+          <a class="btn" href="自动控制理论1/第03讲_题目卡.png">题目卡</a>
+          <a class="text-link" href="自动控制理论1/制作记录/第03讲_制作说明.md">制作说明</a>
+          <a class="text-link" href="自动控制理论1/制作记录/第03讲_核验报告.md">核验报告</a>
+        </div>
+      </div>
+    </article>
+    <article class="video-card" id="auto-04">
+      <div class="video-frame">
+        <video controls preload="none" poster="自动控制理论1/第04讲_封面.jpg">
+          <source src="自动控制理论1/自动控制理论1_第04讲_李雅普诺夫与Routh稳定性.mp4" type="video/mp4">
+          请打开 <a href="自动控制理论1/自动控制理论1_第04讲_李雅普诺夫与Routh稳定性.mp4">MP4</a>。
+        </video>
+      </div>
+      <div class="video-body">
+        <div class="episode-tag"><span class="num">AUTO-04</span><span>7:35</span></div>
+        <h3>稳定性 I：李雅普诺夫与 Routh</h3>
+        <p class="desc">相平面、能量函数、Routh 表逐格扫描；临界参数的实时实验台。</p>
+        <p class="examples">例题：Lyapunov 加权消交叉项、Routh 参数区间与零行/零首列。</p>
+        <div class="links">
+          <a class="btn primary" href="自动控制理论1/自动控制理论1_第04讲_李雅普诺夫与Routh稳定性.mp4">打开视频</a>
+          <a class="btn" href="自动控制理论1/自动控制理论1_第04讲_李雅普诺夫与Routh稳定性.srt">字幕 SRT</a>
+          <a class="btn" href="自动控制理论1/第04讲_题目卡.png">题目卡</a>
+          <a class="text-link" href="自动控制理论1/制作记录/第04讲_制作说明.md">制作说明</a>
+          <a class="text-link" href="自动控制理论1/制作记录/第04讲_核验报告.md">核验报告</a>
+        </div>
+      </div>
+    </article>
+    <article class="video-card" id="auto-05">
+      <div class="video-frame">
+        <video controls preload="none" poster="自动控制理论1/第05讲_封面.jpg">
+          <source src="自动控制理论1/自动控制理论1_第05讲_根轨迹与频域稳定性.mp4" type="video/mp4">
+          请打开 <a href="自动控制理论1/自动控制理论1_第05讲_根轨迹与频域稳定性.mp4">MP4</a>。
+        </video>
+      </div>
+      <div class="video-body">
+        <div class="episode-tag"><span class="num">AUTO-05</span><span>7:41</span></div>
+        <h3>稳定性 II：根轨迹与频率特性</h3>
+        <p class="desc">根轨迹关键点、Bode 图、Nyquist 绕圈与稳定裕度。</p>
+        <p class="examples">例题：根轨迹草图、Bode/Nyquist 与相角/增益裕度。</p>
+        <div class="links">
+          <a class="btn primary" href="自动控制理论1/自动控制理论1_第05讲_根轨迹与频域稳定性.mp4">打开视频</a>
+          <a class="btn" href="自动控制理论1/自动控制理论1_第05讲_根轨迹与频域稳定性.srt">字幕 SRT</a>
+          <a class="btn" href="自动控制理论1/第05讲_题目卡.png">题目卡</a>
+          <a class="text-link" href="自动控制理论1/制作记录/第05讲_制作说明.md">制作说明</a>
+          <a class="text-link" href="自动控制理论1/制作记录/第05讲_核验报告.md">核验报告</a>
+        </div>
+      </div>
+    </article>
+    <article class="video-card" id="auto-06">
+      <div class="video-frame">
+        <video controls preload="none" poster="自动控制理论1/第06讲_封面.jpg">
+          <source src="自动控制理论1/自动控制理论1_第06讲_稳态误差与动态性能.mp4" type="video/mp4">
+          请打开 <a href="自动控制理论1/自动控制理论1_第06讲_稳态误差与动态性能.mp4">MP4</a>。
+        </video>
+      </div>
+      <div class="video-body">
+        <div class="episode-tag"><span class="num">AUTO-06</span><span>8:30</span></div>
+        <h3>稳态误差与动态性能</h3>
+        <p class="desc">输入/扰动误差、典型二阶系统两种形式、主导极点近似。</p>
+        <p class="examples">例题：误差叠加、二阶指标与高阶系统降阶。</p>
+        <div class="links">
+          <a class="btn primary" href="自动控制理论1/自动控制理论1_第06讲_稳态误差与动态性能.mp4">打开视频</a>
+          <a class="btn" href="自动控制理论1/自动控制理论1_第06讲_稳态误差与动态性能.srt">字幕 SRT</a>
+          <a class="btn" href="自动控制理论1/第06讲_题目卡.png">题目卡</a>
+          <a class="text-link" href="自动控制理论1/制作记录/第06讲_制作说明.md">制作说明</a>
+          <a class="text-link" href="自动控制理论1/制作记录/第06讲_核验报告.md">核验报告</a>
+        </div>
+      </div>
+    </article>
+    <article class="video-card" id="auto-07">
+      <div class="video-frame">
+        <video controls preload="none" poster="自动控制理论1/第07讲_封面.jpg">
+          <source src="自动控制理论1/自动控制理论1_第07讲_极点配置与观测器.mp4" type="video/mp4">
+          请打开 <a href="自动控制理论1/自动控制理论1_第07讲_极点配置与观测器.mp4">MP4</a>。
+        </video>
+      </div>
+      <div class="video-body">
+        <div class="episode-tag"><span class="num">AUTO-07</span><span>7:13</span></div>
+        <h3>状态反馈：极点配置与观测器</h3>
+        <p class="desc">极点配置、可镇定、全维观测器与重构状态反馈。</p>
+        <p class="examples">例题：非标准坐标极点配置与观测器设计。</p>
+        <div class="links">
+          <a class="btn primary" href="自动控制理论1/自动控制理论1_第07讲_极点配置与观测器.mp4">打开视频</a>
+          <a class="btn" href="自动控制理论1/自动控制理论1_第07讲_极点配置与观测器.srt">字幕 SRT</a>
+          <a class="btn" href="自动控制理论1/第07讲_题目卡.png">题目卡</a>
+          <a class="text-link" href="自动控制理论1/制作记录/第07讲_制作说明.md">制作说明</a>
+          <a class="text-link" href="自动控制理论1/制作记录/第07讲_核验报告.md">核验报告</a>
+        </div>
+      </div>
+    </article>
+    <article class="video-card" id="auto-08">
+      <div class="video-frame">
+        <video controls preload="none" poster="自动控制理论1/第08讲_封面.jpg">
+          <source src="自动控制理论1/自动控制理论1_第08讲_根轨迹与频域校正.mp4" type="video/mp4">
+          请打开 <a href="自动控制理论1/自动控制理论1_第08讲_根轨迹与频域校正.mp4">MP4</a>。
+        </video>
+      </div>
+      <div class="video-body">
+        <div class="episode-tag"><span class="num">AUTO-08</span><span>6:40</span></div>
+        <h3>根轨迹与频域校正设计</h3>
+        <p class="desc">超前/滞后校正、参数确定、回代校验与控制器结构限制。</p>
+        <p class="examples">例题：根轨迹超前校正与 Bode 校正。</p>
+        <div class="links">
+          <a class="btn primary" href="自动控制理论1/自动控制理论1_第08讲_根轨迹与频域校正.mp4">打开视频</a>
+          <a class="btn" href="自动控制理论1/自动控制理论1_第08讲_根轨迹与频域校正.srt">字幕 SRT</a>
+          <a class="btn" href="自动控制理论1/第08讲_题目卡.png">题目卡</a>
+          <a class="text-link" href="自动控制理论1/制作记录/第08讲_制作说明.md">制作说明</a>
+          <a class="text-link" href="自动控制理论1/制作记录/第08讲_核验报告.md">核验报告</a>
+        </div>
+      </div>
+    </article></div>
+    </section>
+    <section class="course" id="or" style="--accent:#ffbf68;--accent2:#7ee08b">
+      <header class="course-head">
+        <div class="course-title">
+          <div class="kicker">COURSE · 8 讲</div>
+          <h2>运筹学</h2>
+          <p class="exam">截至 2026-12-28，网络学堂未发布期末考试安排或范围；11 月的《其中考试时间地点》只对应期中（LP、IP、DP），不能推定期末范围。</p>
+        </div>
+        <div class="outline-card">
+          <div class="outline-kicker">修订版期末复习提纲</div>
+          <div class="outline-title">运筹学</div>
+          <div class="outline-stats">45 页 · 66 个完整题干 · 全部模块覆盖</div>
+          <p>35 道编号例题 + 自测；所有题干自足，另附“配套八讲视频”导航与软件比较表。</p>
+          <div class="links">
+            <a class="btn primary" href="运筹学/运筹学_期末复习提纲_修订版.pdf">打开 PDF</a>
+            <a class="btn" href="运筹学/运筹学_期末复习提纲_修订版.md">Markdown</a>
+          </div>
+        </div>
+      </header>
+      <nav class="chips" aria-label="运筹学 分讲导航"><a class="chip" href="#or-01"><b>01</b><span>线性规划与单纯形</span></a><a class="chip" href="#or-02"><b>02</b><span>对偶、灵敏度与影子价格</span></a><a class="chip" href="#or-03"><b>03</b><span>整数规划</span></a><a class="chip" href="#or-04"><b>04</b><span>动态规划</span></a><a class="chip" href="#or-05"><b>05</b><span>非线性规划基础</span></a><a class="chip" href="#or-06"><b>06</b><span>约束优化：KKT 与对偶</span></a><a class="chip" href="#or-07"><b>07</b><span>图论与最短路</span></a><a class="chip" href="#or-08"><b>08</b><span>网络流、运输与指派</span></a></nav>
+      <div class="video-grid">
+    <article class="video-card" id="or-01">
+      <div class="video-frame">
+        <video controls preload="none" poster="运筹学/第01讲_封面.jpg">
+          <source src="运筹学/运筹学_第01讲_线性规划与单纯形.mp4" type="video/mp4">
+          请打开 <a href="运筹学/运筹学_第01讲_线性规划与单纯形.mp4">MP4</a>。
+        </video>
+      </div>
+      <div class="video-body">
+        <div class="episode-tag"><span class="num">OR-01</span><span>7:32</span></div>
+        <h3>线性规划与单纯形</h3>
+        <p class="desc">建模、可行域、标准形、单纯形旋转、退化/无界/两阶段法。</p>
+        <p class="examples">例题：食品采购最低费用；Quiz 中两次翻转的单纯形表。</p>
+        <div class="links">
+          <a class="btn primary" href="运筹学/运筹学_第01讲_线性规划与单纯形.mp4">打开视频</a>
+          <a class="btn" href="运筹学/运筹学_第01讲_线性规划与单纯形.srt">字幕 SRT</a>
+          <a class="btn" href="运筹学/第01讲_题目卡.png">题目卡</a>
+          <a class="text-link" href="运筹学/制作记录/第01讲_制作说明.md">制作说明</a>
+          <a class="text-link" href="运筹学/制作记录/第01讲_核验报告.md">核验报告</a>
+        </div>
+      </div>
+    </article>
+    <article class="video-card" id="or-02">
+      <div class="video-frame">
+        <video controls preload="none" poster="运筹学/第02讲_封面.jpg">
+          <source src="运筹学/运筹学_第02讲_对偶灵敏度与影子价格.mp4" type="video/mp4">
+          请打开 <a href="运筹学/运筹学_第02讲_对偶灵敏度与影子价格.mp4">MP4</a>。
+        </video>
+      </div>
+      <div class="video-body">
+        <div class="episode-tag"><span class="num">OR-02</span><span>7:57</span></div>
+        <h3>对偶、灵敏度与影子价格</h3>
+        <p class="desc">对偶模型、互补松弛、影子价格和参数灵敏度区间。</p>
+        <p class="examples">例题：设备机时价格、资源变化与对偶单纯形。</p>
+        <div class="links">
+          <a class="btn primary" href="运筹学/运筹学_第02讲_对偶灵敏度与影子价格.mp4">打开视频</a>
+          <a class="btn" href="运筹学/运筹学_第02讲_对偶灵敏度与影子价格.srt">字幕 SRT</a>
+          <a class="btn" href="运筹学/第02讲_题目卡.png">题目卡</a>
+          <a class="text-link" href="运筹学/制作记录/第02讲_制作说明.md">制作说明</a>
+          <a class="text-link" href="运筹学/制作记录/第02讲_核验报告.md">核验报告</a>
+        </div>
+      </div>
+    </article>
+    <article class="video-card" id="or-03">
+      <div class="video-frame">
+        <video controls preload="none" poster="运筹学/第03讲_封面.jpg">
+          <source src="运筹学/运筹学_第03讲_整数规划.mp4" type="video/mp4">
+          请打开 <a href="运筹学/运筹学_第03讲_整数规划.mp4">MP4</a>。
+        </video>
+      </div>
+      <div class="video-body">
+        <div class="episode-tag"><span class="num">OR-03</span><span>7:37</span></div>
+        <h3>整数规划</h3>
+        <p class="desc">0-1 逻辑、LP 松弛、分支定界树、Gomory 割平面。</p>
+        <p class="examples">例题：割平面切角；分支树与全部最优解。</p>
+        <div class="links">
+          <a class="btn primary" href="运筹学/运筹学_第03讲_整数规划.mp4">打开视频</a>
+          <a class="btn" href="运筹学/运筹学_第03讲_整数规划.srt">字幕 SRT</a>
+          <a class="btn" href="运筹学/第03讲_题目卡.png">题目卡</a>
+          <a class="text-link" href="运筹学/制作记录/第03讲_制作说明.md">制作说明</a>
+          <a class="text-link" href="运筹学/制作记录/第03讲_核验报告.md">核验报告</a>
+        </div>
+      </div>
+    </article>
+    <article class="video-card" id="or-04">
+      <div class="video-frame">
+        <video controls preload="none" poster="运筹学/第04讲_封面.jpg">
+          <source src="运筹学/运筹学_第04讲_动态规划.mp4" type="video/mp4">
+          请打开 <a href="运筹学/运筹学_第04讲_动态规划.mp4">MP4</a>。
+        </video>
+      </div>
+      <div class="video-body">
+        <div class="episode-tag"><span class="num">OR-04</span><span>7:17</span></div>
+        <h3>动态规划</h3>
+        <p class="desc">Bellman 递推、最短路/资源分配/背包、MDP 值迭代。</p>
+        <p class="examples">例题：分层最短路与六格 MDP 值迭代/策略改进。</p>
+        <div class="links">
+          <a class="btn primary" href="运筹学/运筹学_第04讲_动态规划.mp4">打开视频</a>
+          <a class="btn" href="运筹学/运筹学_第04讲_动态规划.srt">字幕 SRT</a>
+          <a class="btn" href="运筹学/第04讲_题目卡.png">题目卡</a>
+          <a class="text-link" href="运筹学/制作记录/第04讲_制作说明.md">制作说明</a>
+          <a class="text-link" href="运筹学/制作记录/第04讲_核验报告.md">核验报告</a>
+        </div>
+      </div>
+    </article>
+    <article class="video-card" id="or-05">
+      <div class="video-frame">
+        <video controls preload="none" poster="运筹学/第05讲_封面.jpg">
+          <source src="运筹学/运筹学_第05讲_非线性规划基础.mp4" type="video/mp4">
+          请打开 <a href="运筹学/运筹学_第05讲_非线性规划基础.mp4">MP4</a>。
+        </video>
+      </div>
+      <div class="video-body">
+        <div class="episode-tag"><span class="num">OR-05</span><span>6:52</span></div>
+        <h3>非线性规划基础</h3>
+        <p class="desc">凸性/Hessian、无约束最优性、一维搜索、梯度/FR/Newton。</p>
+        <p class="examples">例题：零 Hessian 判定与三种算法迭代对比。</p>
+        <div class="links">
+          <a class="btn primary" href="运筹学/运筹学_第05讲_非线性规划基础.mp4">打开视频</a>
+          <a class="btn" href="运筹学/运筹学_第05讲_非线性规划基础.srt">字幕 SRT</a>
+          <a class="btn" href="运筹学/第05讲_题目卡.png">题目卡</a>
+          <a class="text-link" href="运筹学/制作记录/第05讲_制作说明.md">制作说明</a>
+          <a class="text-link" href="运筹学/制作记录/第05讲_核验报告.md">核验报告</a>
+        </div>
+      </div>
+    </article>
+    <article class="video-card" id="or-06">
+      <div class="video-frame">
+        <video controls preload="none" poster="运筹学/第06讲_封面.jpg">
+          <source src="运筹学/运筹学_第06讲_约束优化KKT与对偶.mp4" type="video/mp4">
+          请打开 <a href="运筹学/运筹学_第06讲_约束优化KKT与对偶.mp4">MP4</a>。
+        </video>
+      </div>
+      <div class="video-body">
+        <div class="episode-tag"><span class="num">OR-06</span><span>7:14</span></div>
+        <h3>约束优化：KKT 与对偶</h3>
+        <p class="desc">切锥/法锥、约束规范、KKT、拉格朗日对偶与罚函数。</p>
+        <p class="examples">例题：约束规范失效与 KKT/强对偶实例。</p>
+        <div class="links">
+          <a class="btn primary" href="运筹学/运筹学_第06讲_约束优化KKT与对偶.mp4">打开视频</a>
+          <a class="btn" href="运筹学/运筹学_第06讲_约束优化KKT与对偶.srt">字幕 SRT</a>
+          <a class="btn" href="运筹学/第06讲_题目卡.png">题目卡</a>
+          <a class="text-link" href="运筹学/制作记录/第06讲_制作说明.md">制作说明</a>
+          <a class="text-link" href="运筹学/制作记录/第06讲_核验报告.md">核验报告</a>
+        </div>
+      </div>
+    </article>
+    <article class="video-card" id="or-07">
+      <div class="video-frame">
+        <video controls preload="none" poster="运筹学/第07讲_封面.jpg">
+          <source src="运筹学/运筹学_第07讲_图论与最短路.mp4" type="video/mp4">
+          请打开 <a href="运筹学/运筹学_第07讲_图论与最短路.mp4">MP4</a>。
+        </video>
+      </div>
+      <div class="video-body">
+        <div class="episode-tag"><span class="num">OR-07</span><span>7:58</span></div>
+        <h3>图论与最短路</h3>
+        <p class="desc">图/树、Dijkstra、Bellman-Ford、Floyd 与负边反例。</p>
+        <p class="examples">例题：最小支撑树 vs 最短路、负边与负环。</p>
+        <div class="links">
+          <a class="btn primary" href="运筹学/运筹学_第07讲_图论与最短路.mp4">打开视频</a>
+          <a class="btn" href="运筹学/运筹学_第07讲_图论与最短路.srt">字幕 SRT</a>
+          <a class="btn" href="运筹学/第07讲_题目卡.png">题目卡</a>
+          <a class="text-link" href="运筹学/制作记录/第07讲_制作说明.md">制作说明</a>
+          <a class="text-link" href="运筹学/制作记录/第07讲_核验报告.md">核验报告</a>
+        </div>
+      </div>
+    </article>
+    <article class="video-card" id="or-08">
+      <div class="video-frame">
+        <video controls preload="none" poster="运筹学/第08讲_封面.jpg">
+          <source src="运筹学/运筹学_第08讲_网络流运输与指派.mp4" type="video/mp4">
+          请打开 <a href="运筹学/运筹学_第08讲_网络流运输与指派.mp4">MP4</a>。
+        </video>
+      </div>
+      <div class="video-body">
+        <div class="episode-tag"><span class="num">OR-08</span><span>8:12</span></div>
+        <h3>网络流、运输与指派</h3>
+        <p class="desc">最大流/最小割、最小费用流、运输问题、Hungarian 指派。</p>
+        <p class="examples">例题：最大流反向边撤回、运输表调整与指派独立零。</p>
+        <div class="links">
+          <a class="btn primary" href="运筹学/运筹学_第08讲_网络流运输与指派.mp4">打开视频</a>
+          <a class="btn" href="运筹学/运筹学_第08讲_网络流运输与指派.srt">字幕 SRT</a>
+          <a class="btn" href="运筹学/第08讲_题目卡.png">题目卡</a>
+          <a class="text-link" href="运筹学/制作记录/第08讲_制作说明.md">制作说明</a>
+          <a class="text-link" href="运筹学/制作记录/第08讲_核验报告.md">核验报告</a>
+        </div>
+      </div>
+    </article></div>
+    </section>
+<section class="course" id="ai" style="--accent:#7ee08b;--accent2:#4fe3d0">
+<header class="course-head">
+<div class="course-title">
+<div class="kicker">COURSE · 11 讲</div>
+<h2>人工智能原理</h2>
+<p class="exam">期末考试 2027-01-12（周二）14:30–16:30；按学号分配五教 5105/5205/5305。2026-12-25 通知未写范围、题型或开闭卷；Lecture 1 课件第 47–48 页另列考试约占 50%、半闭卷、可带一张 A4 双面笔记，最终以教师/助教通知为准。Lecture 0 日程末周的“从逻辑推理到思维链”截至 2026-12-28 尚无独立课件。</p>
+</div>
+<div class="outline-card">
+<div class="outline-kicker">期末复习提纲</div>
+<div class="outline-title">人工智能原理</div>
+<div class="outline-stats">50 页 · 46 个完整题干 · 全部模块覆盖</div>
+<p>11 章、16 讲全部覆盖，含 Lecture 10 的 CNN 与 RNN/LSTM/GRU；每题完整题干；选读/不作要求、材料差异与“未发布范围”均已标注。</p>
+<div class="links">
+<a class="btn primary" href="人工智能原理/人工智能原理_期末复习提纲.pdf">打开 PDF</a>
+<a class="btn" href="人工智能原理/人工智能原理_期末复习提纲.md">Markdown</a>
+<a class="btn" href="人工智能原理/制作记录/提纲制作报告.md">提纲制作报告</a>
+</div>
+</div>
+</header>
+<nav aria-label="人工智能原理 分讲导航" class="chips"><a class="chip" href="#ai-01"><b>01</b><span>绪论与无信息搜索</span></a><a class="chip" href="#ai-02"><b>02</b><span>有信息搜索</span></a><a class="chip" href="#ai-03"><b>03</b><span>约束满足问题</span></a><a class="chip" href="#ai-04"><b>04</b><span>对抗搜索</span></a><a class="chip" href="#ai-05"><b>05</b><span>线性回归与 Logistic 回归</span></a><a class="chip" href="#ai-06"><b>06</b><span>前馈神经网络与卷积神经网络</span></a><a class="chip" href="#ai-07"><b>07</b><span>循环神经网络与 LSTM/GRU</span></a><a class="chip" href="#ai-08"><b>08</b><span>Transformer 与注意力机制</span></a><a class="chip" href="#ai-09"><b>09</b><span>马尔可夫决策过程与动态规划</span></a><a class="chip" href="#ai-10"><b>10</b><span>蒙特卡洛与时序差分</span></a><a class="chip" href="#ai-11"><b>11</b><span>价值近似与策略梯度</span></a></nav>
+<div class="video-grid">
+<article class="video-card" id="ai-01">
+<div class="video-frame">
+<video controls="" poster="人工智能原理/第01讲_封面.jpg" preload="none">
+<source src="人工智能原理/人工智能原理_第01讲_绪论与无信息搜索.mp4" type="video/mp4"/>
+          请打开 <a href="人工智能原理/人工智能原理_第01讲_绪论与无信息搜索.mp4">MP4</a>。
+        </video>
+</div>
+<div class="video-body">
+<div class="episode-tag"><span class="num">AI-01</span><span>10:36</span></div>
+<h3>绪论与无信息搜索</h3>
+<p class="desc">AI 概述与课程地图；状态空间、BFS/UCS/DFS/DLS/IDS、复杂度与选读理论。</p>
+<p class="examples">例题：BFS/DFS 搜索树；UCS 路径改善与 IDS 计数。</p>
+<div class="links">
+<a class="btn primary" href="人工智能原理/人工智能原理_第01讲_绪论与无信息搜索.mp4">打开视频</a>
+<a class="btn" href="人工智能原理/人工智能原理_第01讲_绪论与无信息搜索.srt">字幕 SRT</a>
+<a class="btn" href="人工智能原理/第01讲_题目卡.png">题目卡</a>
+<a class="text-link" href="人工智能原理/制作记录/第01讲_制作说明.md">制作说明</a>
+<a class="text-link" href="人工智能原理/制作记录/第01讲_核验报告.md">核验报告</a>
+</div>
+</div>
+</article>
+<article class="video-card" id="ai-02">
+<div class="video-frame">
+<video controls="" poster="人工智能原理/第02讲_封面.jpg" preload="none">
+<source src="人工智能原理/人工智能原理_第02讲_有信息搜索.mp4" type="video/mp4"/>
+          请打开 <a href="人工智能原理/人工智能原理_第02讲_有信息搜索.mp4">MP4</a>。
+        </video>
+</div>
+<div class="video-body">
+<div class="episode-tag"><span class="num">AI-02</span><span>10:33</span></div>
+<h3>有信息搜索</h3>
+<p class="desc">贪婪最佳优先、A* 的完备性/最优性、启发函数设计与反例。</p>
+<p class="examples">例题：A* 扩展顺序与最优路径；贪婪最佳优先反例。</p>
+<div class="links">
+<a class="btn primary" href="人工智能原理/人工智能原理_第02讲_有信息搜索.mp4">打开视频</a>
+<a class="btn" href="人工智能原理/人工智能原理_第02讲_有信息搜索.srt">字幕 SRT</a>
+<a class="btn" href="人工智能原理/第02讲_题目卡.png">题目卡</a>
+<a class="text-link" href="人工智能原理/制作记录/第02讲_制作说明.md">制作说明</a>
+<a class="text-link" href="人工智能原理/制作记录/第02讲_核验报告.md">核验报告</a>
+</div>
+</div>
+</article>
+<article class="video-card" id="ai-03">
+<div class="video-frame">
+<video controls="" poster="人工智能原理/第03讲_封面.jpg" preload="none">
+<source src="人工智能原理/人工智能原理_第03讲_约束满足问题.mp4" type="video/mp4"/>
+          请打开 <a href="人工智能原理/人工智能原理_第03讲_约束满足问题.mp4">MP4</a>。
+        </video>
+</div>
+<div class="video-body">
+<div class="episode-tag"><span class="num">AI-03</span><span>10:49</span></div>
+<h3>约束满足问题</h3>
+<p class="desc">CSP 表示、节点/边/路径相容、回溯搜索、前向检查/AC-3 与局部搜索。</p>
+<p class="examples">例题：三变量 CSP 的约束传播；四皇后最小冲突。</p>
+<div class="links">
+<a class="btn primary" href="人工智能原理/人工智能原理_第03讲_约束满足问题.mp4">打开视频</a>
+<a class="btn" href="人工智能原理/人工智能原理_第03讲_约束满足问题.srt">字幕 SRT</a>
+<a class="btn" href="人工智能原理/第03讲_题目卡.png">题目卡</a>
+<a class="text-link" href="人工智能原理/制作记录/第03讲_制作说明.md">制作说明</a>
+<a class="text-link" href="人工智能原理/制作记录/第03讲_核验报告.md">核验报告</a>
+</div>
+</div>
+</article>
+<article class="video-card" id="ai-04">
+<div class="video-frame">
+<video controls="" poster="人工智能原理/第04讲_封面.jpg" preload="none">
+<source src="人工智能原理/人工智能原理_第04讲_对抗搜索.mp4" type="video/mp4"/>
+          请打开 <a href="人工智能原理/人工智能原理_第04讲_对抗搜索.mp4">MP4</a>。
+        </video>
+</div>
+<div class="video-body">
+<div class="episode-tag"><span class="num">AI-04</span><span>10:30</span></div>
+<h3>对抗搜索</h3>
+<p class="desc">博弈树、Minimax、Alpha-Beta、截断搜索、MCTS 与随机博弈。</p>
+<p class="examples">例题：完整博弈树的剪枝；UCT 选择与回传。</p>
+<div class="links">
+<a class="btn primary" href="人工智能原理/人工智能原理_第04讲_对抗搜索.mp4">打开视频</a>
+<a class="btn" href="人工智能原理/人工智能原理_第04讲_对抗搜索.srt">字幕 SRT</a>
+<a class="btn" href="人工智能原理/第04讲_题目卡.png">题目卡</a>
+<a class="text-link" href="人工智能原理/制作记录/第04讲_制作说明.md">制作说明</a>
+<a class="text-link" href="人工智能原理/制作记录/第04讲_核验报告.md">核验报告</a>
+</div>
+</div>
+</article>
+<article class="video-card" id="ai-05">
+<div class="video-frame">
+<video controls="" poster="人工智能原理/第05讲_封面.jpg" preload="none">
+<source src="人工智能原理/人工智能原理_第05讲_线性回归与Logistic回归.mp4" type="video/mp4"/>
+          请打开 <a href="人工智能原理/人工智能原理_第05讲_线性回归与Logistic回归.mp4">MP4</a>。
+        </video>
+</div>
+<div class="video-body">
+<div class="episode-tag"><span class="num">AI-05</span><span>10:15</span></div>
+<h3>线性回归与 Logistic 回归</h3>
+<p class="desc">最小二乘、梯度下降、正则化与验证；Logistic/Softmax、交叉熵与评价。</p>
+<p class="examples">例题：最小二乘/岭回归；Logistic/Softmax 梯度与更新。</p>
+<div class="links">
+<a class="btn primary" href="人工智能原理/人工智能原理_第05讲_线性回归与Logistic回归.mp4">打开视频</a>
+<a class="btn" href="人工智能原理/人工智能原理_第05讲_线性回归与Logistic回归.srt">字幕 SRT</a>
+<a class="btn" href="人工智能原理/第05讲_题目卡.png">题目卡</a>
+<a class="text-link" href="人工智能原理/制作记录/第05讲_制作说明.md">制作说明</a>
+<a class="text-link" href="人工智能原理/制作记录/第05讲_核验报告.md">核验报告</a>
+</div>
+</div>
+</article>
+<article class="video-card" id="ai-06">
+<div class="video-frame">
+<video controls="" poster="人工智能原理/第06讲_封面.jpg" preload="none">
+<source src="人工智能原理/人工智能原理_第06讲_前馈神经网络与卷积神经网络.mp4" type="video/mp4"/>
+          请打开 <a href="人工智能原理/人工智能原理_第06讲_前馈神经网络与卷积神经网络.mp4">MP4</a>。
+        </video>
+</div>
+<div class="video-body">
+<div class="episode-tag"><span class="num">AI-06</span><span>11:27</span></div>
+<h3>前馈神经网络与卷积神经网络</h3>
+<p class="desc">神经元、前馈网络、反向传播、卷积、池化、参数共享与 CNN。</p>
+<p class="examples">例题：小型前馈网络反传；卷积尺寸与参数量。</p>
+<div class="links">
+<a class="btn primary" href="人工智能原理/人工智能原理_第06讲_前馈神经网络与卷积神经网络.mp4">打开视频</a>
+<a class="btn" href="人工智能原理/人工智能原理_第06讲_前馈神经网络与卷积神经网络.srt">字幕 SRT</a>
+<a class="btn" href="人工智能原理/第06讲_题目卡.png">题目卡</a>
+<a class="text-link" href="人工智能原理/制作记录/第06讲_制作说明.md">制作说明</a>
+<a class="text-link" href="人工智能原理/制作记录/第06讲_核验报告.md">核验报告</a>
+</div>
+</div>
+</article>
+<article class="video-card" id="ai-07">
+<div class="video-frame">
+<video controls="" poster="人工智能原理/第07讲_封面.jpg" preload="none">
+<source src="人工智能原理/人工智能原理_第07讲_循环神经网络与LSTM-GRU.mp4" type="video/mp4"/>
+          请打开 <a href="人工智能原理/人工智能原理_第07讲_循环神经网络与LSTM-GRU.mp4">MP4</a>。
+        </video>
+</div>
+<div class="video-body">
+<div class="episode-tag"><span class="num">AI-07</span><span>10:53</span></div>
+<h3>循环神经网络与 LSTM/GRU</h3>
+<p class="desc">序列建模、RNN、BPTT、梯度消失/长期依赖、LSTM 与 GRU。</p>
+<p class="examples">例题：RNN 三步展开与参数；LSTM/GRU 门更新。</p>
+<div class="links">
+<a class="btn primary" href="人工智能原理/人工智能原理_第07讲_循环神经网络与LSTM-GRU.mp4">打开视频</a>
+<a class="btn" href="人工智能原理/人工智能原理_第07讲_循环神经网络与LSTM-GRU.srt">字幕 SRT</a>
+<a class="btn" href="人工智能原理/第07讲_题目卡.png">题目卡</a>
+<a class="text-link" href="人工智能原理/制作记录/第07讲_制作说明.md">制作说明</a>
+<a class="text-link" href="人工智能原理/制作记录/第07讲_核验报告.md">核验报告</a>
+</div>
+</div>
+</article>
+<article class="video-card" id="ai-08">
+<div class="video-frame">
+<video controls="" poster="人工智能原理/第08讲_封面.jpg" preload="none">
+<source src="人工智能原理/人工智能原理_第08讲_Transformer与注意力机制.mp4" type="video/mp4"/>
+          请打开 <a href="人工智能原理/人工智能原理_第08讲_Transformer与注意力机制.mp4">MP4</a>。
+        </video>
+</div>
+<div class="video-body">
+<div class="episode-tag"><span class="num">AI-08</span><span>11:51</span></div>
+<h3>Transformer 与注意力机制</h3>
+<p class="desc">NLP/ELMo 引入、缩放点积注意力、编码器/解码器、多头与位置编码。</p>
+<p class="examples">例题：注意力权重与输出；多头/掩码/参数量。</p>
+<div class="links">
+<a class="btn primary" href="人工智能原理/人工智能原理_第08讲_Transformer与注意力机制.mp4">打开视频</a>
+<a class="btn" href="人工智能原理/人工智能原理_第08讲_Transformer与注意力机制.srt">字幕 SRT</a>
+<a class="btn" href="人工智能原理/第08讲_题目卡.png">题目卡</a>
+<a class="text-link" href="人工智能原理/制作记录/第08讲_制作说明.md">制作说明</a>
+<a class="text-link" href="人工智能原理/制作记录/第08讲_核验报告.md">核验报告</a>
+</div>
+</div>
+</article>
+<article class="video-card" id="ai-09">
+<div class="video-frame">
+<video controls="" poster="人工智能原理/第09讲_封面.jpg" preload="none">
+<source src="人工智能原理/人工智能原理_第09讲_马尔可夫决策过程与动态规划.mp4" type="video/mp4"/>
+          请打开 <a href="人工智能原理/人工智能原理_第09讲_马尔可夫决策过程与动态规划.mp4">MP4</a>。
+        </video>
+</div>
+<div class="video-body">
+<div class="episode-tag"><span class="num">AI-09</span><span>10:39</span></div>
+<h3>马尔可夫决策过程与动态规划</h3>
+<p class="desc">老虎机与 RL 基本概念、马尔可夫过程、MDP、贝尔曼方程、策略/价值迭代。</p>
+<p class="examples">例题：两状态策略评价/改进；网格价值迭代。</p>
+<div class="links">
+<a class="btn primary" href="人工智能原理/人工智能原理_第09讲_马尔可夫决策过程与动态规划.mp4">打开视频</a>
+<a class="btn" href="人工智能原理/人工智能原理_第09讲_马尔可夫决策过程与动态规划.srt">字幕 SRT</a>
+<a class="btn" href="人工智能原理/第09讲_题目卡.png">题目卡</a>
+<a class="text-link" href="人工智能原理/制作记录/第09讲_制作说明.md">制作说明</a>
+<a class="text-link" href="人工智能原理/制作记录/第09讲_核验报告.md">核验报告</a>
+</div>
+</div>
+</article>
+<article class="video-card" id="ai-10">
+<div class="video-frame">
+<video controls="" poster="人工智能原理/第10讲_封面.jpg" preload="none">
+<source src="人工智能原理/人工智能原理_第10讲_蒙特卡洛与时序差分.mp4" type="video/mp4"/>
+          请打开 <a href="人工智能原理/人工智能原理_第10讲_蒙特卡洛与时序差分.mp4">MP4</a>。
+        </video>
+</div>
+<div class="video-body">
+<div class="episode-tag"><span class="num">AI-10</span><span>10:51</span></div>
+<h3>蒙特卡洛与时序差分</h3>
+<p class="desc">MC 预测/控制、探索与 ε-贪心、TD(0)、SARSA、Q-learning 与 on/off-policy。</p>
+<p class="examples">例题：首访/每访 MC 均值；TD/SARSA/Q-learning 更新。</p>
+<div class="links">
+<a class="btn primary" href="人工智能原理/人工智能原理_第10讲_蒙特卡洛与时序差分.mp4">打开视频</a>
+<a class="btn" href="人工智能原理/人工智能原理_第10讲_蒙特卡洛与时序差分.srt">字幕 SRT</a>
+<a class="btn" href="人工智能原理/第10讲_题目卡.png">题目卡</a>
+<a class="text-link" href="人工智能原理/制作记录/第10讲_制作说明.md">制作说明</a>
+<a class="text-link" href="人工智能原理/制作记录/第10讲_核验报告.md">核验报告</a>
+</div>
+</div>
+</article>
+<article class="video-card" id="ai-11">
+<div class="video-frame">
+<video controls="" poster="人工智能原理/第11讲_封面.jpg" preload="none">
+<source src="人工智能原理/人工智能原理_第11讲_价值近似与策略梯度.mp4" type="video/mp4"/>
+          请打开 <a href="人工智能原理/人工智能原理_第11讲_价值近似与策略梯度.mp4">MP4</a>。
+        </video>
+</div>
+<div class="video-body">
+<div class="episode-tag"><span class="num">AI-11</span><span>10:24</span></div>
+<h3>价值近似与策略梯度</h3>
+<p class="desc">线性/神经网络价值近似、DQN 引入、策略梯度、REINFORCE 与 Actor-Critic。</p>
+<p class="examples">例题：线性 VFA 的 TD 更新；REINFORCE 与 Actor-Critic；DQN 经验回放选例。</p>
+<div class="links">
+<a class="btn primary" href="人工智能原理/人工智能原理_第11讲_价值近似与策略梯度.mp4">打开视频</a>
+<a class="btn" href="人工智能原理/人工智能原理_第11讲_价值近似与策略梯度.srt">字幕 SRT</a>
+<a class="btn" href="人工智能原理/第11讲_题目卡.png">题目卡</a>
+<a class="text-link" href="人工智能原理/制作记录/第11讲_制作说明.md">制作说明</a>
+<a class="text-link" href="人工智能原理/制作记录/第11讲_核验报告.md">核验报告</a>
+</div>
+</div>
+</article></div>
+</section>
+<section class="verify">
+  <h2>核验摘要</h2>
+  <p>27 讲视频均为 1920×1080 / 30 fps / H.264 + AAC，字幕烧录并附 SRT。每讲至少两道完整题干例题，README 附“参考风格落地”逐条证据；三份提纲共 130 页、150 个完整“题干”块，每道编号例题都有独立题干。完整解码、音轨、时长和数值复算已通过，具体见各讲制作说明与核验报告。</p>
+  <p>视觉语言参考：B 站 keysking《STM32入门教程-2025》第 12 集（BV1QN411D7ak）。仅借鉴示意图、流动信号、实时面板等视觉方法，不使用原视频 logo、水印、角色、素材或音频。</p>
+  <div class="links"><a class="btn primary" href="README.md">交付说明</a><a class="btn" href="manifest.json">SHA-256 清单</a><a class="btn" href="skill/course-review-production/SKILL.md">工作流 skill</a><a class="btn" href="https://github.com/Yangyongyu0506/THU-course-review/releases/tag/originals-1080p">原始 1080p 视频</a></div>
+</section>
+</main>
+<footer>
+  共 27 讲 · 约 4 小时。由 course-review-production skill 编排；本页是独立的 GitHub Pages 项目页，网页视频为 1080p 优化版，完整原片见 Releases。
+</footer>
+</body>
+</html>
