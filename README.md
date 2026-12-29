@@ -28,7 +28,7 @@
 
 - 为满足 GitHub Pages 单站 1 GB 限制，网页版音频统一为 AAC 128 kbps 单声道；对于体积较大的 AI 视频，视频流使用更高压缩效率的 1080p H.264 参数重新编码。
 - 体积本身较小的文件保留原始视频流；自动控制理论(1) 与运筹学的视频流保持原码流。
-- 未降码率的全部 27 讲完整 1080p 原始视频（含原始音频）保存在本仓库的 [GitHub Releases](https://github.com/Yangyongyu0506/THU-course-review/releases/tag/originals-1080p)，约 1.24 GB。
+- 未降码率的全部 27 讲完整 1080p 原始视频（含原始音频）保存在本仓库的 [GitHub Releases](https://github.com/Yangyongyu0506/THU-course-review/releases/tag/originals-1080p)，约 1.3 GB。
 - GitHub Release 附件使用 ASCII 名称（例如 `ai_01_intro_search.mp4`）；与中文原文件名的逐项对照、时长、字节数与 SHA-256 见 [ORIGINALS.md](ORIGINALS.md)。
 
 ## 打开方式

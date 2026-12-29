@@ -1,6 +1,6 @@
 # 完整 1080p 原始视频文件对照
 
-本 Release 保存 27 个未经降码率的 1080p 原始视频，总大小约 1.24 GiB。原始文件与 GitHub Pages 网页优化版一一对应。
+本 Release 保存 27 个未经降码率的 1080p 原始视频，共 1,299,095,032 字节（约 1.30 GB）。原始文件与 GitHub Pages 网页优化版一一对应。
 
 - 网页版：<https://yangyongyu0506.github.io/THU-course-review/>
 - Release：<https://github.com/Yangyongyu0506/THU-course-review/releases/tag/originals-1080p>

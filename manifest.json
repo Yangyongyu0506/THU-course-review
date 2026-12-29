@@ -232,13 +232,13 @@
     },
     {
       "path": "ORIGINALS.md",
-      "bytes": 6935,
-      "sha256": "c7cce8762b69c187a0c63617d6827a4c08b4f15c4395f2aaeca5d80362b1a26c"
+      "bytes": 6955,
+      "sha256": "fabd60c0e254e9ba2107b365bb572d30d89efa6b910002cf406a5d52d0522322"
     },
     {
       "path": "README.md",
-      "bytes": 6515,
-      "sha256": "abbdc05c61692ad058d4c27f873570a663c33927e2304cfd99280839c5b6587e"
+      "bytes": 6514,
+      "sha256": "401a50206a454731ce75826eccc0c8bd554d7bfb9b2d99f74263703453383859"
     },
     {
       "path": "index.html",
