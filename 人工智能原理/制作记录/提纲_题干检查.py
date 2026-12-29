@@ -57,7 +57,7 @@ def check():
 
 def check_pdf(rows):
     with pymupdf.open(FILE.with_suffix(".pdf")) as doc:
-        assert 40 <= len(doc) <= 60
+        assert len(doc) == 61
         assert all(abs(p.rect.width-595.28)<1 and abs(p.rect.height-841.89)<1 for p in doc)
         text = [p.get_text() for p in doc]
         assert "目录" in text[0] and len(doc.get_toc())>=14

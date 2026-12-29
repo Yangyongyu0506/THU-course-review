@@ -26,6 +26,8 @@ HEADER_TEMPLATE = r"""
 \renewcommand{\arraystretch}{1.22}
 \setlength{\emergencystretch}{3em}
 
+\AtBeginEnvironment{quote}{\sloppy}
+
 \titleformat{\section}{\Large\bfseries\color{navy}}{}{0pt}{}
 \titleformat{\subsection}{\large\bfseries\color{accent}}{}{0pt}{}
 \titleformat{\subsubsection}{\normalsize\bfseries\color{navy}}{}{0pt}{}

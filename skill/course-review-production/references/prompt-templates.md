@@ -68,6 +68,12 @@ README 必须有一节“参考风格落地”，逐条给出时间点/截图。
 
 视频题干预览必须保存 `preview/stems_contact.png`；旁白要读完整题干，不得只说“见课件”。
 
+## 关键概念段（强制）
+
+- 所有 `outline-new-prompt.md` / `outline-revision-prompt.md` 已要求在每个一级章标题后插入 3–4 个关键概念（术语、定义、作用）的章首框。给主控变量时，如有既存 `docs/keyconcepts/raw/` 数据，要明确路径和章标题核对要求。
+- 所有 `episode-prompt.md` 已要求成片最前有 3 个概念的开场段（画面、口播、烧录字幕），并使用与主体一致的音色/语速。若由主控统一后处理开场，也要把 3 个概念交给该流程，并在最终成片验证，而不是只在 README 留术语。
+- 不要把概念段放到片尾，不要只做独立 intro 文件；合并后的成片和 SRT 必须包含它。数据结构、脚本和检查见 `references/keyconcepts.md`。
+
 ## 修订提示词的额外规则
 
 - 要求先读现有视频的 `README.md`、`REPORT.md`、`scenes.py`、`storyboard.json`、`verify_examples.py`，保留已有完整题干和数值验证。
