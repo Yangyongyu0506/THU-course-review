@@ -59,3 +59,4 @@ cp -a skills/course-review-production ../.dsh/skills/course-review-production
 - 不得把参考视频的 logo、水印、角色、封面、片段或音频放进成片；`assets/style_examples.jpg` 只含我们自己生成的画面。
 - 关键来源、页码、数值验证、题目卡和完整报告必须落盘，不能只在对话里总结。
 - 每个一级提纲章和每一讲成片都必须有显式关键概念说明；新增后同步字幕、时长、页面和清单。
+- **存量课程**补关键概念时按全量改造：全部讲次、全部正式章、真实修改 MP4、重建提纲与所有交付/发布链（含 GitHub Pages、Releases、skill 副本），不得只做样例。

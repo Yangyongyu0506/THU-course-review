@@ -409,13 +409,13 @@
     },
     {
       "path": "skill/course-review-production/README.md",
-      "bytes": 4349,
-      "sha256": "781c10176ac7f8400406e178956e0c5824ec9167b2cc6432a6424a89128f66bf"
+      "bytes": 4565,
+      "sha256": "d8320c4eb419e870f5a61eb202f444ce138c499aa5a6a0b5c052c8b62da454b6"
     },
     {
       "path": "skill/course-review-production/SKILL.md",
-      "bytes": 8598,
-      "sha256": "1b17e4f7a8177a3cb6c6258178c22eb41b808e7ac199cf32dc03ebcf1fe5359b"
+      "bytes": 11261,
+      "sha256": "92a8df384f4c79a48902d38b447551919c7efb200ca3bf25c5f67cf6c09a7130"
     },
     {
       "path": "skill/course-review-production/assets/pyproject.example.toml",
@@ -439,8 +439,8 @@
     },
     {
       "path": "skill/course-review-production/references/keyconcepts.md",
-      "bytes": 6997,
-      "sha256": "b3af3ae7d7e46ab579dfa7efb6a5fac78901991a856bea8a749a41bb1fb89f55"
+      "bytes": 9124,
+      "sha256": "a80df70bdd58df691314e69500d03aff6fe7835a268b1f1c65e163b1ad6a08c2"
     },
     {
       "path": "skill/course-review-production/references/keysking-style.md",
@@ -454,18 +454,18 @@
     },
     {
       "path": "skill/course-review-production/references/pipeline.md",
-      "bytes": 16116,
-      "sha256": "a2a0ab3f7bdd67e6983096177e3ed21fed1f5ebd430976bc6b3d4d597b2a6162"
+      "bytes": 16870,
+      "sha256": "e918f856bab3ea2e01e782bccfbf2782d540b012163dd3069e11eda62cb92c0d"
     },
     {
       "path": "skill/course-review-production/references/prompt-templates.md",
-      "bytes": 6428,
-      "sha256": "9b26a1773db6985f91be3b0c3c067da3da0ced92c60b33a49c932d5a7961470e"
+      "bytes": 6654,
+      "sha256": "f3930122f2ce33d62d49ddb99d61949498a34e33ab1b7e375abdd2b5c4170e2d"
     },
     {
       "path": "skill/course-review-production/references/quality-gates.md",
-      "bytes": 6674,
-      "sha256": "a470832b4c591e8cae30f05bbebebce3852eb8e24af7d046dc4cde4637483f03"
+      "bytes": 7866,
+      "sha256": "0ffb1d0e781613bb5122f6e655ea6fc3f8076bdfbb852833004aa5934a04ea5d"
     },
     {
       "path": "skill/course-review-production/references/reference-series-plan.md",
