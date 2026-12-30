@@ -8,6 +8,7 @@
 |---|---|
 | 首次创建一整门课的提纲 | `templates/outline-new-prompt.md` |
 | 已有提纲，需要补全每题题干/修订章节 | `templates/outline-revision-prompt.md` |
+| 已有提纲，用户要求增加框图/图/网络/网格/神经网络结构 | `templates/outline-diagrams-prompt.md` |
 | 新建一讲视频 | `templates/episode-prompt.md` |
 | 该讲已经做完，但视觉风格不到位 | `templates/style-revision-prompt.md` |
 | 写系列覆盖计划和分讲表 | `templates/series-plan-template.md` |
@@ -42,6 +43,13 @@
 | `{{OUTLINE_PDF}}` | 提纲 PDF 输出路径 | 与 MD 同名 `.pdf` |
 | `{{OUTLINE_REPORT}}` | 提纲报告路径 | 含覆盖、题干、数值、页数检查 |
 | `{{OLD_OUTLINE}}` / `{{OLD_REPORT}}` | 修订前的旧稿与旧报告 | 只读，不修改 |
+| `{{PROJECT_ROOT}}` | 项目根目录 | 图片路径相对该目录 |
+| `{{CURRENT_PAGES}}` / `{{CURRENT_IMAGE_COUNT}}` | 改造前的 PDF 页数和图像数 | 便于核对增图后的变化 |
+| `{{DIAGRAM_REQUIREMENTS}}` | 本课程必须补的图示清单 | 写具体章节、例题、图/网络/网格/结构，不能只写“多画图” |
+| `{{DRAW_SCRIPT}}` | 生成脚本路径 | 保存在提纲目录下 |
+| `{{FIGURES_DIR}}` | 图片目录 | 如 `outlines/运筹学/figures` |
+| `{{PDF_COMMAND}}` | 重建 PDF 的完整命令 | 复制项目实际 md_to_pdf 命令 |
+| `{{CHECK_SCRIPT}}` | 题干/页数检查脚本路径 | 增图后更新页数/图片数断言 |
 
 ## 写法
 
@@ -74,6 +82,13 @@ README 必须有一节“参考风格落地”，逐条给出时间点/截图。
 - 所有 `episode-prompt.md` 已要求成片最前有 3 个概念的开场段（画面、口播、烧录字幕），并使用与主体一致的音色/语速。若由主控统一后处理开场，也要把 3 个概念交给该流程，并在最终成片验证，而不是只在 README 留术语。
 - 不要把概念段放到片尾，不要只做独立 intro 文件；合并后的成片和 SRT 必须包含它。数据结构、脚本和检查见 `references/keyconcepts.md`。
 - 存量课程改造的提示词必须写明“全部 V 讲、全部 C 章”的覆盖范围，并要求实际修改最终 MP4、重建 PDF、同步 GitHub Pages/Release 和 skill 副本；不要只发一个样例提示词。
+
+## 提纲图示（强制）
+
+- 所有 `outline-new-prompt.md` / `outline-revision-prompt.md` 都已要求提纲按课程类型画必要的框图/图/网络图/网格/神经网络结构；给主控变量时要写清当前页数、已有图片、图目录、可用工具和课程必须覆盖的图示清单。
+- 用户说“提纲不够直观”或明确要求补图时，使用 `templates/outline-diagrams-prompt.md`；这是让 Codex 实际修改 MD、生成图片、重建 PDF 的提示词，不是“描述应该补哪些图”的咨询。
+- 图示要求不能只写在 prompt 里：必须检查实际 PNG、Markdown 嵌入、PDF 图像数、页数、题注/引用和检查脚本。详见 `references/diagrams.md`。
+- 若用户要求“驱动 Codex 完成”，只运行本地 Codex 并把提示词交给它；完成后检查产物，不接受只有口头汇报或只改了说明文档。
 
 ## 修订提示词的额外规则
 

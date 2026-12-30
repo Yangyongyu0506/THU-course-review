@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29",
-  "version": "github-pages-v2-keyconcepts",
+  "generated": "2026-12-30",
+  "version": "github-pages-v3-keyconcepts-figures",
   "site_url": "https://yangyongyu0506.github.io/THU-course-review/",
   "original_video_release": "https://github.com/Yangyongyu0506/THU-course-review/releases/tag/originals-1080p",
   "video_policy": {
@@ -120,12 +120,13 @@
             "校正后的回代校验"
           ]
         }
-      ]
+      ],
+      "outline_figures": 17
     },
     {
       "name": "运筹学",
       "folder": "运筹学",
-      "outline_pages": 53,
+      "outline_pages": 59,
       "outline_stems": 66,
       "episodes": [
         {
@@ -232,12 +233,13 @@
             "对偶势"
           ]
         }
-      ]
+      ],
+      "outline_figures": 26
     },
     {
       "name": "人工智能原理",
       "folder": "人工智能原理",
-      "outline_pages": 61,
+      "outline_pages": 64,
       "outline_stems": 46,
       "episodes": [
         {
@@ -383,7 +385,8 @@
             "行动器与评判器"
           ]
         }
-      ]
+      ],
+      "outline_figures": 22
     }
   ],
   "files": [
@@ -399,23 +402,23 @@
     },
     {
       "path": "README.md",
-      "bytes": 7351,
-      "sha256": "fb4f70ce2c781f2a1b52cc9014984ba2e686e68e25456c664cb4d1b2685a5534"
+      "bytes": 8863,
+      "sha256": "e87a147ba45fc4c90a123a23f1a63c31e8fb2449bf93df594937fb07b0255eeb"
     },
     {
       "path": "index.html",
-      "bytes": 51857,
-      "sha256": "7677dfd2ce52cabe9515f9447d0e544c119310d58931745b884497dee7ef9447"
+      "bytes": 52288,
+      "sha256": "a37206e59a74e66ee258dbd30e785e7345d7181759ad55f66de158c35edde28f"
     },
     {
       "path": "skill/course-review-production/README.md",
-      "bytes": 4565,
-      "sha256": "d8320c4eb419e870f5a61eb202f444ce138c499aa5a6a0b5c052c8b62da454b6"
+      "bytes": 5127,
+      "sha256": "f666fc3c3b9046b5623649ec41cc7e9f6961994f015ee98fe8d49d778c29ad6e"
     },
     {
       "path": "skill/course-review-production/SKILL.md",
-      "bytes": 11261,
-      "sha256": "92a8df384f4c79a48902d38b447551919c7efb200ca3bf25c5f67cf6c09a7130"
+      "bytes": 15087,
+      "sha256": "0063ddebae01f09cfc2b297aa1ec1cd5fe639c8ae26d3812939b496362c0822a"
     },
     {
       "path": "skill/course-review-production/assets/pyproject.example.toml",
@@ -433,14 +436,19 @@
       "sha256": "3ab4c666157bac915e0b34838ad84abd12ee49212859655b19cb9c510bd1480b"
     },
     {
+      "path": "skill/course-review-production/references/diagrams.md",
+      "bytes": 9149,
+      "sha256": "f0c235fd2e42b2e095ceb5bd709cf910e6e5c029567026fa391d77026239f808"
+    },
+    {
       "path": "skill/course-review-production/references/example-series-plan-ai.md",
       "bytes": 17568,
       "sha256": "a9149469f2d781c19c333aeb405408890c0e0432cffe3fa6075137a939f73557"
     },
     {
       "path": "skill/course-review-production/references/keyconcepts.md",
-      "bytes": 9124,
-      "sha256": "a80df70bdd58df691314e69500d03aff6fe7835a268b1f1c65e163b1ad6a08c2"
+      "bytes": 9357,
+      "sha256": "dd33bcdebbb242d1f4d5effc2f8dc5633793a65ccff9171bf519c5f7928a3cd4"
     },
     {
       "path": "skill/course-review-production/references/keysking-style.md",
@@ -454,18 +462,18 @@
     },
     {
       "path": "skill/course-review-production/references/pipeline.md",
-      "bytes": 16870,
-      "sha256": "e918f856bab3ea2e01e782bccfbf2782d540b012163dd3069e11eda62cb92c0d"
+      "bytes": 17884,
+      "sha256": "c1d5b67a229fa5a8d30ba225e1bb3bb3bc628ade2f51c76f56ff318c776fbff6"
     },
     {
       "path": "skill/course-review-production/references/prompt-templates.md",
-      "bytes": 6654,
-      "sha256": "f3930122f2ce33d62d49ddb99d61949498a34e33ab1b7e375abdd2b5c4170e2d"
+      "bytes": 8342,
+      "sha256": "b69050cf615d449fe241f961c1875fa83c8ba9fde675f9d8cb7ce3d63c55a4a7"
     },
     {
       "path": "skill/course-review-production/references/quality-gates.md",
-      "bytes": 7866,
-      "sha256": "0ffb1d0e781613bb5122f6e655ea6fc3f8076bdfbb852833004aa5934a04ea5d"
+      "bytes": 9256,
+      "sha256": "20ce7e70549d2f445971c8e9ba0a1f1d04fb01fbbd51e2d196cc3e051b9157f4"
     },
     {
       "path": "skill/course-review-production/references/reference-series-plan.md",
@@ -588,14 +596,19 @@
       "sha256": "94c931e4b57642a08d28a6fb1df2da1187bdf56a0e405a384ec0af275fb8b9d9"
     },
     {
+      "path": "skill/course-review-production/templates/outline-diagrams-prompt.md",
+      "bytes": 3635,
+      "sha256": "aa457066ae181c7ab5685787f87b25db848eafe34cacced83ab1bf3efe724f44"
+    },
+    {
       "path": "skill/course-review-production/templates/outline-new-prompt.md",
-      "bytes": 4095,
-      "sha256": "7cc0595be4784f1730e88020ad1893d35905a4277f4d02f580a7f24a1a1c133c"
+      "bytes": 5591,
+      "sha256": "797919ae2cc8f167284cb198885692e721f9a92ee03d760f1115c0d771c7fd04"
     },
     {
       "path": "skill/course-review-production/templates/outline-revision-prompt.md",
-      "bytes": 2487,
-      "sha256": "a530f352787d908fa9cae61629a9f12063c2cd3ee3f0f82f4186c54d9d89f5f5"
+      "bytes": 3332,
+      "sha256": "8f4171cacb5034d504b82c030c17558528f0945f0d68a49da03318b28ab913f3"
     },
     {
       "path": "skill/course-review-production/templates/series-plan-template.md",
@@ -614,13 +627,13 @@
     },
     {
       "path": "人工智能原理/人工智能原理_期末复习提纲.md",
-      "bytes": 113782,
-      "sha256": "20e7ad4ef6a441d4fee470d1b45328d0f9d6a759004c80de1fdbc8b93e7e0161"
+      "bytes": 123336,
+      "sha256": "c3fcf986e1b9e00cff3c122b8407ab86c984b25bc24e74754316562dd1598f76"
     },
     {
       "path": "人工智能原理/人工智能原理_期末复习提纲.pdf",
-      "bytes": 566862,
-      "sha256": "d2327b8913eb1d72950dcc5d5e898e748e50c2bfbd3ce68752d5bf0401666300"
+      "bytes": 2439235,
+      "sha256": "b50b7892964bbd093987f1ffd950e3fb14f2ba96ccaaadf638acd3ccfb030855"
     },
     {
       "path": "人工智能原理/人工智能原理_第01讲_绪论与无信息搜索.mp4",
@@ -799,13 +812,13 @@
     },
     {
       "path": "人工智能原理/制作记录/提纲_题干检查.py",
-      "bytes": 4343,
-      "sha256": "06f46533a52de03b65df9e57e96559b5c0f534041700ec95c6963f54231016de"
+      "bytes": 4412,
+      "sha256": "a5c684db7c232547814855887623809f59d884a3df3aea7d395211dd0461d955"
     },
     {
       "path": "人工智能原理/制作记录/提纲制作报告.md",
-      "bytes": 16062,
-      "sha256": "edaa54feb6abb40489194db8d4fa0a0fc41f568a63fc3f5ee71cc245f1eea321"
+      "bytes": 23185,
+      "sha256": "b32259a7d57bfc2e32baeeb88eca2f187a6a251b92331d174f438f9a692623d1"
     },
     {
       "path": "人工智能原理/制作记录/第01讲_制作说明.md",
@@ -1194,13 +1207,13 @@
     },
     {
       "path": "自动控制理论1/自动控制理论1_期末复习提纲_修订版.md",
-      "bytes": 99893,
-      "sha256": "8d3340ec04d21f38c6f4b05697fa069eb6a358b8fe0a77aa7f3f16c418419ca5"
+      "bytes": 106520,
+      "sha256": "a5cfa13dd094fcfe6f5190c1bc9bd4bc9f15a5bbf03ea910cf5e348cc9fbd2e7"
     },
     {
       "path": "自动控制理论1/自动控制理论1_期末复习提纲_修订版.pdf",
-      "bytes": 631556,
-      "sha256": "28e9f5a0ee605c873e105dc7af73a9237e0ed19ec7f8f649dea68e0fc544d42d"
+      "bytes": 979694,
+      "sha256": "f9c7e5aa2cf15a3dea337c495d260a2150433c1ad7c794a47fb6264d3bdcd7fa"
     },
     {
       "path": "自动控制理论1/自动控制理论1_第01讲_模型I_微分方程到传递函数与框图.mp4",
@@ -1444,13 +1457,13 @@
     },
     {
       "path": "运筹学/运筹学_期末复习提纲_修订版.md",
-      "bytes": 117474,
-      "sha256": "338d5e521edcc92c496e544538e32c3b597196400ccc1b3d51dc4e085a929384"
+      "bytes": 127855,
+      "sha256": "4ea399ab8acc2389cbafcb9219c51360d3b68d10dc85113f09f188e4e5a7bce7"
     },
     {
       "path": "运筹学/运筹学_期末复习提纲_修订版.pdf",
-      "bytes": 529178,
-      "sha256": "e6d45ce313658b3288460ef013b37eb0d58b40809f88ed8622624d5d239ec5eb"
+      "bytes": 3237272,
+      "sha256": "d551afe1de622f806e04ae4a12a1c3a7377a75b853d16bc908bf315152b7942f"
     },
     {
       "path": "运筹学/运筹学_第01讲_线性规划与单纯形.mp4",
@@ -1554,5 +1567,31 @@
         "人工智能原理": 61
       }
     }
+  },
+  "figure_addition": {
+    "date": "2026-12-30",
+    "outline": {
+      "pages_before": 157,
+      "pages_after": 166,
+      "figures_before": 5,
+      "figures_after": 65,
+      "new_figures": 60,
+      "page_counts": {
+        "自动控制理论1": 43,
+        "运筹学": 59,
+        "人工智能原理": 64
+      },
+      "figure_counts": {
+        "自动控制理论1": 17,
+        "运筹学": 26,
+        "人工智能原理": 22
+      },
+      "new_figure_counts": {
+        "自动控制理论1": 12,
+        "运筹学": 26,
+        "人工智能原理": 22
+      }
+    },
+    "source": "local Codex sessions; per-outline REPORT*.md and check_figures*.py"
   }
 }

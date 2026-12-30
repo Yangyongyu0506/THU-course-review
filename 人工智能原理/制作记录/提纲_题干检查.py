@@ -57,11 +57,12 @@ def check():
 
 def check_pdf(rows):
     with pymupdf.open(FILE.with_suffix(".pdf")) as doc:
-        assert len(doc) == 61
+        assert len(doc) == 64
+        assert sum(len(p.get_image_info()) for p in doc) == 22
         assert all(abs(p.rect.width-595.28)<1 and abs(p.rect.height-841.89)<1 for p in doc)
         text = [p.get_text() for p in doc]
         assert "目录" in text[0] and len(doc.get_toc())>=14
-        assert not re.search(r"[\ufffd\x00]","".join(text))
+        assert not re.search(r"[\ufffd\uffff\x00]","".join(text))
         ids = {}
         for i,(p,t) in enumerate(zip(doc,text),1):
             assert all(39 < b[0] and b[2] < 556 and b[3] < 799 for b in p.get_text("blocks")), i
