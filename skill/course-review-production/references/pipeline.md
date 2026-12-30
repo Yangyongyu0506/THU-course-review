@@ -127,6 +127,7 @@ mkdir -p materials/manifests logs/<key>
 
 1. **视频概念数据**：每讲从本讲材料抽取 3 个概念，字段 `term` / `screen` / `speak`（见 `references/keyconcepts.md`）。每个概念写清定义、作用和边界，`screen` 约 40 个汉字，`speak` 1–2 句。
 2. **提纲概念数据**：每章 3–4 个概念，字段 `term` / `definition` / `role`；标题必须与提纲原文一级标题逐字一致。在章标题后插入「本章关键概念」框，然后重建 PDF、重跑题干/数值/分页检查，更新报告页数。
+   - 字段中的数学公式/上下标必须使用行内 LaTeX `$...$`（如 `$f_i(x)\le0$`、`$V=3x_1^2+4x_2^2$`），不能留下裸 `_`、`^`、`\`、Unicode 上下标；插入脚本保护数学片段，只转义数学之外文本。PDF 生成后要抽取/目检关键概念块，确认没有 `f_i`/`x^2` 这类未编译记号。
 3. **视频段**：用 `scripts/kc_scene.py` 与 `scripts/build_keyconcept_intros.py` 生成每讲 `intro.mp4`（以及站点的较低码率版本）。开场要包含标题页、概念卡、回顾，音色/语速与主体一致，底部留字幕区。
 4. **合并**：用 `scripts/combine_keyconcept_videos.py` 把 `intro.mp4` 与原主体优先用 concat copy 拼接（必须实际解码验证），并为每讲生成按 intro 时长偏移的合并 SRT。网页版用网页 intro + 网页主体，full 版用 full intro + 原主体。
 5. **回填**：页面卡片与 manifest 的讲时长、总时长、提纲页数、README、报告、Release 文件与文件清单全部改成这次关键概念版的数字；旧版文档中的主体时码要标明“成片定位需加开场时长”，或直接更新时码。

@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-30",
-  "version": "github-pages-v4-keyconcepts-figures-3d",
+  "version": "github-pages-v5-keyconcepts-figures-3d-math",
   "site_url": "https://yangyongyu0506.github.io/THU-course-review/",
   "original_video_release": "https://github.com/Yangyongyu0506/THU-course-review/releases/tag/originals-1080p",
   "video_policy": {
@@ -402,13 +402,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 9531,
-      "sha256": "a6573fdfaabe9cb0e178c2918c807e98224453d7fb46176f2843b44a0f438136"
+      "bytes": 10076,
+      "sha256": "d1e47f6a16934d12e8f8a7f9b610d67f2de720093687ac34700548186cf3cb23"
     },
     {
       "path": "index.html",
-      "bytes": 52510,
-      "sha256": "2d39984cb65e73796c0573895e5e497cc34ed5a35b33720c27803feb4c9a7f49"
+      "bytes": 52565,
+      "sha256": "86dcf16e26b5c16c4ebde7aaff0b7dc19acca5717f34ba285b6c026a5caf7a76"
     },
     {
       "path": "skill/course-review-production/README.md",
@@ -417,8 +417,8 @@
     },
     {
       "path": "skill/course-review-production/SKILL.md",
-      "bytes": 16131,
-      "sha256": "79457ec4b996a2d310a1fe66173b2a898ed746aeaef65845269c13fcf57836dd"
+      "bytes": 16489,
+      "sha256": "6b94ea5db0416523cb79e27213c9942add3b6ab1c5a263612bd0de7ace1eb2b9"
     },
     {
       "path": "skill/course-review-production/assets/pyproject.example.toml",
@@ -447,8 +447,8 @@
     },
     {
       "path": "skill/course-review-production/references/keyconcepts.md",
-      "bytes": 9412,
-      "sha256": "24a8c69fbe0cbfb268c36c5c787109644149f2836351383a1cb27f00806c68b5"
+      "bytes": 10572,
+      "sha256": "df1114407328c970c9033c7a87e803899e72f68e327e3a4849c0f3aeae12dff8"
     },
     {
       "path": "skill/course-review-production/references/keysking-style.md",
@@ -457,23 +457,23 @@
     },
     {
       "path": "skill/course-review-production/references/lessons-learned.md",
-      "bytes": 8121,
-      "sha256": "50f75f83be4a209bce9c008f72d428133401ee24ff11d13f2fb6c9e1ea8502a8"
+      "bytes": 9615,
+      "sha256": "ba1d0aa3bb17d0fa83e5013e052478acb60f5ef856a1cfce0284e3c6fba796bd"
     },
     {
       "path": "skill/course-review-production/references/pipeline.md",
-      "bytes": 18323,
-      "sha256": "ef1ee2ad9ae8b045759ddb3dcc0f738e04eb2723e54dbec9ef042552cfe729e5"
+      "bytes": 18657,
+      "sha256": "8f90d005d66e5d1384b4a4d3da3b30f936773fd1301528b3b73c40467bcb9a66"
     },
     {
       "path": "skill/course-review-production/references/prompt-templates.md",
-      "bytes": 8672,
-      "sha256": "5e45efa83acead4f43fb722e02df2ea0742609bcd1a14d2a77ff01f99dc7b0e6"
+      "bytes": 8911,
+      "sha256": "cd0dc6e514c465f73e11b62843ca997c68f951b6ef1744890a60c2df7466abdd"
     },
     {
       "path": "skill/course-review-production/references/quality-gates.md",
-      "bytes": 9551,
-      "sha256": "3206efd17b02de91b3aa26171c1302c35f129283ba04b27f3004e4a9fb7bf0c2"
+      "bytes": 9762,
+      "sha256": "cb5ac0d88c06054e82317cb8f1157790cade8acc9d29985eb558c929f177b748"
     },
     {
       "path": "skill/course-review-production/references/reference-series-plan.md",
@@ -537,8 +537,8 @@
     },
     {
       "path": "skill/course-review-production/scripts/insert_outline_keyconcepts.py",
-      "bytes": 3176,
-      "sha256": "7da55401e287ed7aa811c0d91b87338a8cb07f3500758a65709f610a8bb40a77"
+      "bytes": 5791,
+      "sha256": "9671fb3426103acf292f9389f6d089a24fbd2aeb5d7265364aac513a16a5bacc"
     },
     {
       "path": "skill/course-review-production/scripts/kc_scene.py",
@@ -602,13 +602,13 @@
     },
     {
       "path": "skill/course-review-production/templates/outline-new-prompt.md",
-      "bytes": 5845,
-      "sha256": "609138de95e07c4274f41b709ade217c47a33eab4db7908557c877f5981d2095"
+      "bytes": 6169,
+      "sha256": "d9414ad4583cf964079c8d60df70ce65b9e67f58e6ddaa17c5b93e7538082afa"
     },
     {
       "path": "skill/course-review-production/templates/outline-revision-prompt.md",
-      "bytes": 3569,
-      "sha256": "36487110db6c8f00495fd806d371f1d9dc5ee55b7ee1416f02f2dd5daeb4018a"
+      "bytes": 3802,
+      "sha256": "8727c5885fbb0d10c13c27942130f941dbbf9aaa545fb1ed1b8e595b11657880"
     },
     {
       "path": "skill/course-review-production/templates/series-plan-template.md",
@@ -627,13 +627,13 @@
     },
     {
       "path": "人工智能原理/人工智能原理_期末复习提纲.md",
-      "bytes": 123336,
-      "sha256": "c3fcf986e1b9e00cff3c122b8407ab86c984b25bc24e74754316562dd1598f76"
+      "bytes": 123549,
+      "sha256": "8beeff85347aacf9a40af28acc3cb4eca5749d0c0b09db0e96a2b614ed64a91a"
     },
     {
       "path": "人工智能原理/人工智能原理_期末复习提纲.pdf",
-      "bytes": 2439235,
-      "sha256": "b50b7892964bbd093987f1ffd950e3fb14f2ba96ccaaadf638acd3ccfb030855"
+      "bytes": 2440212,
+      "sha256": "fcc97e2ddf52a8d01c2287e4c62d0a7f3c0c2e856091c14b3b88c9c84158bedb"
     },
     {
       "path": "人工智能原理/人工智能原理_第01讲_绪论与无信息搜索.mp4",
@@ -817,8 +817,8 @@
     },
     {
       "path": "人工智能原理/制作记录/提纲制作报告.md",
-      "bytes": 23185,
-      "sha256": "b32259a7d57bfc2e32baeeb88eca2f187a6a251b92331d174f438f9a692623d1"
+      "bytes": 23303,
+      "sha256": "ddfa2ce1a6bbf59c19c23a53aa7e36877a8c5457b01a045cb62867335f6c7a5b"
     },
     {
       "path": "人工智能原理/制作记录/第01讲_制作说明.md",
@@ -1207,13 +1207,13 @@
     },
     {
       "path": "自动控制理论1/自动控制理论1_期末复习提纲_修订版.md",
-      "bytes": 107503,
-      "sha256": "a41be2001db8793cc36ed7778004b580d8f963d7896184b9ee2ea638ed0172d0"
+      "bytes": 107859,
+      "sha256": "766ad08296d4a173decc5c4e2da596aeecee7c983dd2d60c49d725c9b25395db"
     },
     {
       "path": "自动控制理论1/自动控制理论1_期末复习提纲_修订版.pdf",
-      "bytes": 1894370,
-      "sha256": "8ee76872eeb59cb0993982e498e9bc8c2fb8a0cc8a51ec3ce3eeccd306c67b3d"
+      "bytes": 1894216,
+      "sha256": "542203c052edc6f63ac4ab67d1b3f90bca884d58defc148ff843bab563834e3c"
     },
     {
       "path": "自动控制理论1/自动控制理论1_第01讲_模型I_微分方程到传递函数与框图.mp4",
@@ -1457,13 +1457,13 @@
     },
     {
       "path": "运筹学/运筹学_期末复习提纲_修订版.md",
-      "bytes": 130027,
-      "sha256": "66777ab4a14dcc7edbf1acfb3fad7fd2d92b6b8278167848f170ad14f5d64289"
+      "bytes": 130041,
+      "sha256": "75a6620d523d60dc4c620c84bcd7fa43c29d969a3ae7cefb02344e2387098b51"
     },
     {
       "path": "运筹学/运筹学_期末复习提纲_修订版.pdf",
-      "bytes": 5242034,
-      "sha256": "f534634802f1c27a735dc63fb6ae979bdfb160b2b33f8c64314ca3073aaf5ff6"
+      "bytes": 5239867,
+      "sha256": "24d59ee1b8fa56e111530a6e8788f63f64952984c44108d3d42dd1274c895d6e"
     },
     {
       "path": "运筹学/运筹学_第01讲_线性规划与单纯形.mp4",
@@ -1619,5 +1619,39 @@
       }
     },
     "source": "two local Codex sessions; per-outline REPORT*.md, draw_3d_*.py and check_figures*.py"
+  },
+  "math_typography_fix": {
+    "date": "2026-12-30",
+    "scope": "key concepts in the three outlines",
+    "concepts": 108,
+    "concepts_with_math": 86,
+    "fields_with_math": 123,
+    "inline_math_spans": 368,
+    "by_course": {
+      "自动控制理论1": {
+        "concepts": 32,
+        "concepts_with_math": 29,
+        "fields_with_math": 39,
+        "inline_math_spans": 127
+      },
+      "运筹学": {
+        "concepts": 32,
+        "concepts_with_math": 20,
+        "fields_with_math": 28,
+        "inline_math_spans": 96
+      },
+      "人工智能原理": {
+        "concepts": 44,
+        "concepts_with_math": 37,
+        "fields_with_math": 56,
+        "inline_math_spans": 145
+      }
+    },
+    "pages_before": 168,
+    "pages_after": 168,
+    "figures_before": 72,
+    "figures_after": 72,
+    "checks": "9 outline checks; non-keyconcept text identical; old PNG hashes unchanged; PDF text scan clean",
+    "report": "docs/keyconcepts/MATH_REPORT.md"
   }
 }
