@@ -74,7 +74,7 @@
 ## uv 与渲染链
 
 - 所有 Python 操作使用 `./bin/uv run`；禁止 pip/conda/全局 npm 安装 Python 包。示例依赖见 `assets/pyproject.example.toml`。
-- 环境需要 Manim、edge-tts、PyMuPDF、python-pptx、pypandoc-binary、NumPy、SciPy；系统需要 ffmpeg、xelatex、Noto CJK 字体。
+- 环境需要 Manim、edge-tts、PyMuPDF、python-pptx、pypandoc-binary、NumPy、SciPy、Matplotlib（3D 提纲图）；系统需要 ffmpeg、xelatex、Noto CJK 字体。
 - 没有 root 权限时，Manim 的 Cairo/Pango 编译需要开发头文件；可用项目内解包的 `.sysroot/` 并让 `bin/uv` 设置 `PKG_CONFIG_PATH`/`CFLAGS`/`LDFLAGS`，不要因此改用 pip。
 - TTS：`./bin/uv run python scripts/tts_sections.py --storyboard ... --outdir ...`。
 - 合片：`./bin/uv run python scripts/assemble_video.py --video ... --audio ... --srt ... --output ... --burn-subtitles`。

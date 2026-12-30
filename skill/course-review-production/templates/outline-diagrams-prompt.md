@@ -25,7 +25,8 @@
 - 至少覆盖用户指定的全部提纲、全部相关章和全部例题，不得只做样图。
 
 ## 图的生成与嵌入
-- 用 `./bin/uv run python` 和可用库（PIL/numpy/scipy/networkx 等）或系统 Graphviz `dot`；如果 venv 没有 matplotlib，不要安装新包或改 `pyproject.toml`/`uv.lock`，改用 PIL/Graphviz；不要用系统 python。中文用 CJK 字体并实际验证无缺字。
+- 用 `./bin/uv run python` 和可用库（PIL/numpy/scipy/networkx/matplotlib）；当前项目 venv 用 `uv add` 加入了 Matplotlib 3D。不要临时装包、不要改 `pyproject.toml`/`uv.lock`、不要用系统 python。中文用 CJK 字体并实际验证无缺字。
+- 若本任务要求 3D 图（如非线性规划目标函数/迭代、Lyapunov 能量/状态轨线），必须用 `matplotlib.use("Agg")` 的真实 3D 曲面加真实数据点/数值积分轨迹；设置可写 `MPLCONFIGDIR`，调整视角/轴标签/图例，检查文本遮挡和可读性。不要用旋转 2D 图或伪 3D 阴影代替。
 - 在 `{{DRAW_SCRIPT}}` 中保存可复跑脚本，PNG 放入 `{{FIGURES_DIR}}`；浅色背景、清晰的线/箭头/标签，适合 A4 打印。
 - Markdown 使用项目根相对路径 `{{FIGURES_DIR}}/<name>.png`，按版面加 `{width=...%}`（一般 80%–96%）；图和图注贴近对应章节/例题，不能全部堆到附录。
 - 每张图按章编号“图 X-Y”，紧跟中文图注（注明“自绘/重绘”及依据），正文至少一处写“如图 X-Y 所示”。已有图片也补统一编号和题注；图不要遮挡、裁切或把字号缩到不可读。
